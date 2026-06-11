@@ -16,3 +16,5 @@ His birds led him to the Witchlight Carnival with unusual urgency. He doesn't kn
 In combat, Erophin uses Hunter's Mark and his swarm of birds to harry enemies. His birds finished a giant snake in spectacular fashion — swooping down and turning its corpse to stone.
 
 Against Agdon Longscarf on the Tollway, Erophin popped his butterfly wings a second time and conjured Zephyr Strike for a speed boost, circling overhead with his longbow. It was his Ensnaring Strike — a single arrow that bloomed vines around the invisible, sprinting brigand — that finally brought the Brigand Prince face-down in the mud.
+
+In session 4, Erophin got too close to a hostile sprite in a tree and took a poisoned arrow to the arm, spending a round fighting at disadvantage. He now carries a **heavy crossbow** from Bavlorna's hunting crate, taken at Pip's insistence for extra range damage. The party holds the title **Duke of Muckstone**.

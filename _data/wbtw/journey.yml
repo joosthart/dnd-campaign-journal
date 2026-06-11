@@ -340,13 +340,49 @@
   region: hither
   category: Landmark
   name: "The Sinking Palace"
-  short: "Where one joins the Soggy Court. Session 3 ended at its doors."
+  short: "Where one joins the Soggy Court — and where the clothesline goes all the way up."
   long: >-
     Three round sections of sunken architecture connected by a tree, approached
-    by a thin strip of land. To join the Soggy Court — and thereby gain
-    audience with Bavlorna Blightstraw — the party must acquire proper attire
-    and paperwork here. On the walk over, Aruni paused at a half-submerged
-    pillar strung with a spider's web around a king-jewel fern — a quiet fey
-    signal that her home forests still knew where she was. The session ended
-    at the palace doors.
-  session: 3
+    by a thin strip of land. The party obtained their Soggy Court finery from
+    the clothesline at the back — patchwork, mud-stained, and wholly appropriate.
+    Baba noticed the clothesline continued upward through the clouds, and climbed.
+    At the top: Bavlorna's upper cottage, on massive wooden stilts, containing a
+    gelatinous cube pool, an oval mirror (portal-like), dress dummies, and a black
+    pointy hat.
+  session: 4
+
+- type: line
+  region: hither
+
+- type: stop
+  region: hither
+  category: Location
+  name: "Bavlorna's Upper Cottage"
+  short: "Bavlorna's cottage on stilts, above the clouds. Sneaked into via clothesline."
+  long: >-
+    A fog-wrapped cottage perched on massive wooden stilts above the Sinking Palace.
+    Reached by climbing the clothesline. Inside: a large recessed pool of murky
+    water with a gelatinous cube lurking below the surface; a great oval mirror
+    (resembling the portals from the Hall of Illusions); dress dummies with ugly
+    home-stitched garments; and a black pointy hat. Mostly junk and rotten fruit.
+    The gelatinous cube may be hiding Octavian's stolen heart.
+  session: 4
+
+- type: line
+  region: hither
+
+- type: stop
+  region: hither
+  category: Location
+  name: "Toadstool Patch & Huts"
+  short: "Giant grey-blue toadstools, Octavian's sorrowful music, and Baron Illik's ambush."
+  long: >-
+    A wide patch of enormous grey-blue toadstools on the far side of the island
+    — larger than any Aruni had seen outside the Feywild, radiating profound
+    loneliness to the touch. In their shadow sat Octavian, a blue-skinned musician
+    playing sorrowful flute, his heart replaced by a goat's by Bavlorna. Nearby,
+    a tree full of hostile sarcastic sprites (tiny poisoned arrows). And past a
+    small bridge: a row of huts — one holding a giant toad the king's guards were
+    ordered to let swallow them; one holding Baron Illik of Mugstomp and his four
+    bullywug guards, where a brutal fight left Pip at 0 HP and Illik dead.
+  session: 4

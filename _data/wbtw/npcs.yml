@@ -150,12 +150,14 @@
   long: >-
     One of the three hag sisters of the Hourglass Coven, ruling the splinter realm
     of Hither from a cottage at the heart of Downfall. The party has not yet met
-    her, but her name keeps surfacing — the brigands had a tribute pact with her,
-    Clapperclaw's stolen stag skull was likely given to her, and King Gullop wants
-    a boot returned to her. To gain audience, the party must join the Soggy Court.
-    Sir Talavar warned that she can create tiny minion copies of herself.
+    her face to face, but they have been inside her upper cottage (reached via the
+    Sinking Palace clothesline) — finding a gelatinous cube pool, an oval mirror,
+    dress dummies, a black pointy hat, and a crate of hunting gear. She replaced
+    Octavian's heart with a goat's heart, leaving him emotionally numb. The party
+    now carries her Book of Bad Blood and has a boot to return to her. Sir Talavar
+    warned that she can create tiny minion copies of herself.
   first_session: 2
-  last_session: 3
+  last_session: 4
 
 - name: Granny Nightshade
   role: Hag of the Hourglass Coven
@@ -301,9 +303,12 @@
     Keeper of the Emerald Waters, Monarch of the Gilded Pond and Royal Amphibious
     Highness"). Hates Bavlorna but will not confront her — gave the party a stray
     boot to return to her, and directed them to the Sinking Palace to join the
-    Soggy Court.
+    Soggy Court. Officially named the party Missaries of the Soggy Court and
+    charged them with returning the Book of Bad Blood to Bavlorna. After the
+    party foiled Baron Illik's assassination attempt and presented his head,
+    rewarded them with the title Duke of Muckstone.
   first_session: 3
-  last_session: 3
+  last_session: 4
 
 - name: Snoodle
   role: Royal pet crocodile
@@ -315,7 +320,20 @@
     King Gullop XIX's small pet crocodile, dozing at the foot of the throne in
     the Gazebo.
   first_session: 3
-  last_session: 3
+  last_session: 4
+
+- name: Ribble
+  role: Bullywug courtier at the Sinking Palace
+  faction: Soggy Court
+  location: Downfall, Sinking Palace
+  status: neutral
+  short: Escorted the party to the clothesline for their Soggy Court attire.
+  long: >-
+    A bullywug courtier at the Sinking Palace who escorted the party through
+    the hall of croaking courtiers to the clothesline at the back, where they
+    selected their formal patchwork attire for membership in the Soggy Court.
+  first_session: 4
+  last_session: 4
 
 - name: Duke Grint ("Ickrin")
   role: Bullywug at the Balloon Factory
@@ -375,6 +393,41 @@
     parting: "I think there's another coup in the works."
   first_session: 3
   last_session: 3
+
+- name: Octavian
+  role: Heartless musician
+  faction: Downfall
+  location: Downfall, Toadstool Patch
+  status: neutral
+  short: Blue-skinned flute player. Bavlorna replaced his heart with a goat's.
+  long: >-
+    A slender figure with blue skin and black hair, found sitting among the giant
+    grey-blue toadstools near the huts, playing a sorrowful flute melody. He came
+    to Downfall seeking magic to help him forget something painful, and instead
+    struck a deal with Bavlorna who took more than agreed — replacing his heart
+    with a goat's heart. The substitute keeps him alive but leaves him unable to
+    feel anything, and he can no longer even remember what he originally lost.
+    His real heart is believed to be stored in Bavlorna's abode, possibly inside
+    the gelatinous cube pool in her upper cottage. The party promised to try to
+    recover it.
+  first_session: 4
+  last_session: 4
+
+- name: Baron Illik of Mugstomp
+  role: Defeated bullywug coup plotter
+  faction: Soggy Court
+  location: Downfall (deceased)
+  status: defeated
+  short: Armored bullywug who planned to assassinate King Gullop XIX. Defeated by the party.
+  long: >-
+    A bullywug in heavier armor than usual, attended by four guards in a hut near
+    the bridge. Freely explained his plan to overthrow King Gullop XIX by
+    "accidentally" tripping and stabbing him with a dagger. Had insiders among
+    the palace guard. When negotiations broke down, he attacked the party —
+    dropping Pip to 0 HP. Eventually defeated. Baba presented his head to King
+    Gullop, earning the party the title Duke of Muckstone.
+  first_session: 4
+  last_session: 4
 
 # ─── Mysteries ─────────────────────────────────────────────────────────────
 

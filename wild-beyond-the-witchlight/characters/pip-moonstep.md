@@ -17,6 +17,6 @@ He was the one who convinced Baba to step through the mirror, gently taking her 
 
 Sir Talavar spoke of a fae named **Vorneal Stellhour** — someone proficient in the arcane who fought with swords, from Prismeer — who may be connected to Pip's past.
 
-In combat, Pip activates Bladesong (AC up to 21 with Mage Armor), summons a Shadow Blade, and dual-wields psychic energy and his rapier. In the fight against Agdon Longscarf he landed a natural 20 rapier strike on the Brigand Prince and tried to put him to sleep mid-pursuit. He also rescued Baba with timely one-handed pulls out of muck and unconsciousness alike.
+In combat, Pip activates Bladesong (AC up to 21 with Mage Armor), summons a Shadow Blade, and dual-wields psychic energy and his rapier. In the fight against Agdon Longscarf he landed a natural 20 rapier strike on the Brigand Prince. In the fight against Baron Illik of Mugstomp, he was hit twice before anyone could respond and fell to 0 HP, making death saving throws until Aruni's Bloom spell healed him back to consciousness. He came back swinging: a Shield reaction held Illik off long enough for him to stand, and he finished the baron with a rapier-and-shadow-blade combination that took him off his feet.
 
-He carries a brass fly brooch, a gift from the bullywug Duke Grint at the balloon factory — to be worn when presenting himself at the Soggy Court of Downfall.
+The party is now officially **Missaries of the Soggy Court** and **Dukes of Muckstone**. Pip carries the brass fly brooch from Duke Grint and wears patchwork Soggy Court attire alongside his usual kit.

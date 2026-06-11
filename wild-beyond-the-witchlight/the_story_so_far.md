@@ -7,7 +7,7 @@ campaign: wbtw
 
 *A chronicle of four lost souls, a carnival of wonders, and the misty realm beyond the looking glass.*
 
-*Last updated after: Session 3*
+*Last updated after: Session 4*
 
 ---
 
@@ -111,6 +111,34 @@ The session ended at the doors of the Sinking Palace.
 
 ---
 
+## Chapter 4: Dukes of Muckstone
+
+Before the party even reached the Sinking Palace, Baba had already done something quietly consequential. At the Gazebo, while the others spoke with King Gullop, she noticed a goblet near his throne and retrieved from it a folded note. She said nothing. The note read, in silver letters: *Find Illik, the Baron of Mugstomp at once. The revolution lives.*
+
+At the Sinking Palace, a bullywug courtier named Ribble led them to a clothesline strung behind the building. Row after row of patchwork finery sagged from it, every garment caked in mud and questionable matter — the formal attire of the Soggy Court. The party dressed with varying degrees of reluctance. Baba noticed that the clothesline continued upward past the roofline and kept going, swallowed entirely by the low-hanging clouds. She climbed.
+
+Above the mist, on massive wooden stilts, sat a cottage. She found an unlatched door and slipped inside. The rest of the party followed. The upper room held a recessed pool of murky standing water that smelled of something alive and digesting; a large oval mirror, ornately framed, that behaved exactly like a normal mirror when poked (though it bore a strong resemblance to the portals in the carnival's Hall of Illusions); a row of dress dummies wearing ugly, home-stitched garments; and one very ugly black pointy hat. Aruni recognized a wrongness in the pool — the tingling of something gelatinous and acidic beneath the surface. A gelatinous cube, lurking in the dark water. The party said the carnival password at the walls; the lights came on. Nothing else happened. They climbed back down.
+
+Back at the Gazebo in their patchwork court attire, Gullop formally named them Missaries of the Soggy Court and pressed a leatherbound tome into their hands: the Book of Bad Blood. A record of Bavlorna's grievances against the people of Downfall. King Gullop's own name was in it — he had allowed Sir Talavar to escape in one of his prize balloons — and he confirmed this fact with complete indifference. Another entry bore a name connected to Granny Nightshade. The party shared Baba's note about Illik; Gullop denied knowing anyone by that name, and the insight check agreed he was telling the truth.
+
+They paddled a borrowed boat around to the far side of the island and found a wide field of giant grey-blue toadstools. Aruni touched one and was struck by a wave of loneliness so absolute it sat on the edge of despair — the mushroom had been holding it for someone. Then she heard the music. From somewhere deep in the toadstool cluster, a sorrowful flute drifted through the still air.
+
+They found him in the shadow of the largest cap: a slender figure with blue skin and black hair, eyes closed, playing with the patience of someone who had been sitting there a long time. His name was Octavian. He had come to Downfall seeking magic to help him forget — and instead had struck a deal with a witch who had taken more than she was owed. She had removed his heart and replaced it with a goat's. The substitute kept him alive. It also meant he could feel nothing — no grief, no joy, no longing — and he no longer even remembered what he had originally lost. His real heart, he believed, was somewhere in Bavlorna's abode. The party, thinking of the murky pool in the cottage above the clothesline, suspected they already knew where. They promised to try.
+
+The large tree nearby had holes in its trunk full of tiny, hostile sprites. The sprites opened with insults and escalated to poisoned arrows. Erophin took one in the arm and spent a minute fighting at disadvantage. The party offered truffles. The sprites kept shooting. They walked away. *They're no fun,* came the parting shot from the canopy.
+
+One hut near the bridge held a bullywug guard and a giant toad that had been ordered by the king to be allowed to swallow the guard whenever it wanted to play. Aruni tried Animal Friendship on the toad. The toad was not interested.
+
+In the next hut: Baron Illik of Mugstomp, armored, attended by four bullywug guards, and entirely willing to explain his plan to kill King Gullop to a party of strangers who had knocked on his door. *We approach the king. We pretend to trip. And accidentally — stick — a dagger.* He had insiders among the palace guard. He invited the party to join him. They stalled, tried to redirect him toward an alliance with Bavlorna, and failed. Illik called for initiative.
+
+Five opponents in a hut. The fight was vicious. Illik hit Pip twice before anyone could respond, dropping him to zero and onto the floor. Aruni's Bloom spell carved through the bullywugs in radiant damage while throwing a heal to Pip that pulled him back upright. He cast Shield when a follow-up swing came in — AC 24 for one crucial moment — then put Illik down with a rapier and a slicing shadow blade. Baba, who had wanted to present a head to the king, presented a head to the king.
+
+In a crate beside the bodies, the party found items bearing Bavlorna's mark: a heavy crossbow (taken by Erophin at Pip's insistence), a hunting trap, a rolled cape of moss (taken by Baba), and a sealed box containing seven dead woodland creatures.
+
+King Gullop received the news and the head with aristocratic equanimity. He rewarded the party with a title — Duke of Muckstone, all four of them — and had a servant show them to an empty hut. The long rest that followed was quiet and complete.
+
+---
+
 ## What We Know
 
 ### The Hourglass Coven
@@ -134,9 +162,12 @@ Mr. Light and Mr. Witch are shadar-kai (shadow elves) who made a deal: the Hourg
 - **Jingle Jangle** — key-collecting goblin on Telamy Hill. Robbed by brigands.
 - **Agdon Longscarf** — haregon Brigand Prince of Prismeer. Blue scarf. Lightning fast. Defeated by the party, deposed, and permitted to slink away. Had a tribute pact with Bavlorna. Likely took Clapperclaw's stag skull and gave it to her.
 - **Clapperclaw** — scarecrow in yellow straw overcoat, currently wearing a pumpkin as a substitute head. His true head is a glorious stag skull, stolen by Agdon. Will guide the party to Thither if it is returned.
-- **King Gullop XIX** — bullywug king of Downfall. Rules from the Gazebo in a lily-flower crown, with a pet crocodile named **Snoodle**. Hates Bavlorna but will not confront her. Granted the party a boot to return to her.
+- **King Gullop XIX** — bullywug king of Downfall. Rules from the Gazebo in a lily-flower crown, with a pet crocodile named **Snoodle**. Hates Bavlorna but will not confront her. Granted the party a boot to return to her. Also gave them the Book of Bad Blood to return to Bavlorna. Named the party Dukes of Muckstone after they foiled Illik's coup.
 - **Duke Grint ("Ickrin")** — friendly bullywug at the balloon factory. Helped the party with information. Gave Pip a brass fly brooch for presenting at court.
 - **Gallop Doer** — a rock elemental posing as a stepping stone. Easily offended but ultimately accommodating.
+- **Octavian** — blue-skinned musician found sitting among the giant toadstools, playing a sorrowful flute. Made a deal with Bavlorna; she replaced his heart with a goat's heart, leaving him emotionally numb and unable to remember what he originally lost. His real heart is believed to be stored in Bavlorna's abode — possibly inside the gelatinous cube in her upper cottage pool.
+- **Baron Illik of Mugstomp** — bullywug coup plotter. Had four guards and a plan to "accidentally" stab King Gullop. Attacked the party when negotiations failed. Defeated and killed. His head was presented to the king.
+- **Ribble** — bullywug courtier at the Sinking Palace. Escorted the party to the clothesline for their formal attire.
 
 ### Places Visited (Hither)
 - **Broken Bridge** — the arrival point
@@ -148,10 +179,20 @@ Mr. Light and Mr. Witch are shadar-kai (shadow elves) who made a deal: the Hourg
   - Balloon Factory (recently set ablaze during a prisoner's escape)
   - Bridge of Chattering Heads (former kings mounted on poles)
   - The Gazebo (King Gullop XIX's court)
-  - The Sinking Palace (next stop — where one joins the Soggy Court)
+  - The Sinking Palace (formal attire via clothesline; clothesline leads up to Bavlorna's upper cottage)
+  - **Bavlorna's Upper Cottage** — on stilts above the clouds, reached via the Sinking Palace clothesline. Contains a gelatinous cube pool, an oval mirror (portal-like), dress dummies, a black pointy hat, and a sealed crate of hunting equipment.
+  - **Toadstool Patch** — where Octavian plays his flute
+  - **The Sprite Tree** — home to hostile, sarcastic sprites who shoot poisoned arrows
+  - **The Huts** — a series of huts beyond the bridge; one held Baron Illik (now defeated)
 
 ### The Soggy Court
-Bavlorna grants audience only to members of Downfall's Soggy Court. To join, the party must obtain proper attire and paperwork from the Sinking Palace. Etiquette is everything; flattery is oxygen.
+The party is now officially **Missaries of the Soggy Court** and **Dukes of Muckstone**. Membership required patchwork attire from the Sinking Palace clothesline and a brief audience with the king. The party is authorized to seek an audience with Bavlorna Blightstraw and to return the Book of Bad Blood to her.
+
+### The Book of Bad Blood
+A leatherbound record of grievances Bavlorna holds against residents of Downfall. The party now carries it, charged with returning it to her. Known entries include King Gullop XIX (who helped Sir Talavar escape) and a name connected to Granny Nightshade.
+
+### Octavian
+A blue-skinned musician sitting among the giant toadstools near the Huts. He made a deal with Bavlorna who took his heart and replaced it with a goat's heart, leaving him unable to feel anything. He no longer remembers what he originally sought to forget. His real heart is believed to be in Bavlorna's possession — the party suspects it may be in the gelatinous cube pool inside her upper cottage.
 
 ### Party Inventory of Note
 - Mr. Witch's pocket watch
@@ -160,11 +201,16 @@ Bavlorna grants audience only to members of Downfall's Soggy Court. To join, the
 - Dirlagraun's mirrored ball
 - Erophin's Charm of the Monarch (butterfly wings/flight, 3 uses — 2 spent)
 - A boot from King Gullop, to be returned to Bavlorna
-- A brass fly brooch from Duke Grint (for presenting at the Soggy Court)
+- The Book of Bad Blood — a Bavlorna grudge ledger; to be returned to her
+- A brass fly brooch from Duke Grint (worn at the Soggy Court)
 - A rotten ogre tooth etched with an Elvish moon glyph
 - A tinted green monocle (shows everything green)
 - A small wooden magnifying glass
 - Baba's "bunny brand" — a glowing burnt mark on her arm from Agdon's branding iron
+- Baba's cape of moss (from Bavlorna's hunting crate)
+- Erophin's heavy crossbow (from Bavlorna's hunting crate)
+- A hunting trap (from Bavlorna's hunting crate)
+- A sealed box of seven dead woodland creatures (purpose unknown)
 
 ## Open Threads
 
@@ -172,13 +218,15 @@ Bavlorna grants audience only to members of Downfall's Soggy Court. To join, the
 - Who is Vorneal Stellhour, and is he Pip's lost mentor? No one in Downfall has heard the name.
 - What is the alicorn, and where can it be found?
 - What is the "rule of three"?
-- What awaits at the **Sinking Palace**, and what is required to join the Soggy Court?
-- How do they get Clapperclaw's stag skull back — is it in Bavlorna's cottage?
+- The party must now face **Bavlorna Blightstraw** — armed with a book, a boot, and official titles. What will she demand, and what will they take from her?
+- How do they get **Clapperclaw's stag skull** back — is it in Bavlorna's cottage?
+- How do they retrieve **Octavian's heart** from inside the gelatinous cube in Bavlorna's pool, and what will it cost?
 - What does the Elvish moon glyph on the ogre tooth mean?
-- Who was the escaped bullywug prisoner, who helped him, and is "another coup in the works" as the chattering heads warned?
+- Who was the escaped bullywug prisoner, who helped him, and where is he now?
 - Why does King Gullop want a boot returned to Bavlorna? What does the gesture mean?
 - What does the iron key unlock?
 - Who was the masked woman in the Hall of Illusions who asked about regrets?
 - What is the connection between the raven/blackbird and the disappearances?
 - Where is Dirlagraun's missing child?
 - What is Pip's tingling sensation in Prismeer?
+- What are the seven dead woodland creatures in Bavlorna's sealed box used for?
