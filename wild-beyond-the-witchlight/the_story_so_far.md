@@ -7,7 +7,7 @@ campaign: wbtw
 
 *A chronicle of four lost souls, a carnival of wonders, and the misty realm beyond the looking glass.*
 
-*Last updated after: Session 4*
+*Last updated after: Session 6*
 
 ---
 
@@ -15,11 +15,11 @@ campaign: wbtw
 
 **Erophin** is a 150-year-old wood elf with golden eyes, green-splashed skin, and two large horns. He dresses in worn black and brown leather and carries an elegant black sword with an emerald set in the hilt, alongside a longbow. Birds flock around him constantly, as if drawn by some unseen force. He doesn't know what he lost — only that something is missing, and his birds led him to the Witchlight Carnival to find it. He was crowned the Witchlight Monarch and carries the Charm of the Monarch: the ability to sprout butterfly wings and fly, three times.
 
-**Pip Moonstep** is a 22-year-old harengon — rabbit-folk — with light brown skin, darker hair, and pale blue eyes. He carries a short sword and fights with a dance-like bladesinging style taught to him by a mysterious faerie mentor. Eight years ago, as a young rabbit, Pip snuck into the Witchlight Carnival and followed a strange melody into a hall of mirrors. When he emerged, the rhythm that guided his magic was gone, and his mentor never returned. He came back to the carnival seeking answers — and has now followed the trail into Prismeer itself, where a fae named Vorneal Stellhour may hold the key to his past.
+**Pip Moonstep** is a 22-year-old harengon — rabbit-folk — with light brown skin, darker hair, and pale blue eyes. He carries a short sword and fights with a dance-like bladesinging style taught to him by a mysterious faerie mentor. Eight years ago, as a young rabbit, Pip snuck into the Witchlight Carnival and followed a strange melody into a hall of mirrors. When he emerged, the rhythm that guided his magic was gone, and his mentor never returned. He came back to the carnival seeking answers — and has now followed the trail into Prismeer itself, where a fae named Vorneal Stellhour may hold the key to his past. The tingling at the base of his skull grows stronger near Bavlorna's cottage, and the hag somehow knew what he lost without being told — he has sealed a handshake bargain with her for something that "might be his." He wears Nib's invisible Gloves of Thievery.
 
 **Baba**, also known as Uma, is a tabaxi with purple skin and white hair. She's roughly nine years old, though her sense of time is unreliable — she doesn't quite know how long she worked at the carnival, doing odd jobs in exchange for housing. She received a free ticket from an anonymous benefactor and was the most reluctant to step through the mirror. It was Pip who convinced her, taking her hand at the threshold. What she lost remains unclear, but it may be her memories or her grip on time itself. She now carries a glowing "bunny brand" burned onto her arm — a lingering mark from Agdon Longscarf's branding iron.
 
-**Aruni** is a 142-year-old druid with light dreadlocks and a well-used walking staff. She carries a large backpack bursting with plants and potions and prefers the company of nature to cities. She is searching for someone, but doesn't know who — only that small signs keep pointing her forward. Her birds led her to Erophin, and through him, to the carnival and beyond. As of the swamps of Hither, she has learned to cast Find Familiar and travels with a small hare familiar.
+**Aruni** is a 142-year-old druid with light dreadlocks and a well-used walking staff. She carries a large backpack bursting with plants and potions and prefers the company of nature to cities. She is searching for someone, but doesn't know who — only that small signs keep pointing her forward. Her birds led her to Erophin, and through him, to the carnival and beyond. As of the swamps of Hither, she has learned to cast Find Familiar and travels with a small hare familiar — and in Bavlorna's cottage she wild shaped for the first time in her life, taking the form of a giant constrictor snake against the gelatinous cube.
 
 ---
 
@@ -61,11 +61,11 @@ They spotted a patchwork balloon drifting through the air before it vanished int
 
 Pip recoiled — he'd already lost too much. Baba deadpanned that she had no happy memories at all, which genuinely unsettled the brigands. When diplomacy stalled, the party turned to intimidation. The rolls landed hard — 18s across the board — and the brigands' bravado evaporated. They fled into the mist. Baba took credit: "Bunnies are scared of cats."
 
-Through the shifting fog, the party found a crooked stone tower wrapped in dark branches. Tangled at its top hung the crashed basket of the balloon they'd seen earlier. A small, refined voice called down: *"Psst! You there? I need your help!"* It was Sir Talavar, a violet faerie dragon and servant of the Summer Queen, trapped in a silver birdcage. He'd been escaping from Bavlorna Blightstraw when an ill wind sent his balloon crashing into the tower, killing his pilot, the bullywug Wigglewog. He carried urgent news for his queen but could not free himself — the cage required a special key held by a goblin named Jingle Jangle, who lived on nearby Telamy Hill.
+Through the shifting fog, the party found a crooked stone tower wrapped in dark branches. Tangled at its top hung the crashed basket of the balloon they'd seen earlier. A small, refined voice called down: *"Psst! You there? I need your help!"* It was Sir Talavar, a violet faerie dragon and servant of the Summer Queen, trapped in a silver birdcage. He'd been escaping from Bavlorna Blightstraw when an ill wind sent his balloon crashing into the tower, killing his pilot, the bullywug Wigglewog. He carried urgent news for his queen but could not free himself — the cage required a special key held by a goblin named Jingle Jangle, who lived on nearby Telemy Hill.
 
 Erophin activated his monarch's charm, sprouting colorful butterfly wings with a grumpy expression that delighted the others, and flew up to investigate. He relayed the situation to the party — somewhat garbled. ("Jingle Jangle is stuck in a cage!" "What? Jingle Jangle is in the cage?" "No — Sir Tabular — Sir Talavar — he's the one in the cage!") They sorted it out and headed for the hill.
 
-Telamy Hill rose from the swamp like a sore thumb, its slopes covered in enormous willows that swayed without wind. Five of these awakened trees shuffled forward to greet the party and told them Jingle Jangle had been attacked and robbed by brigands three days prior. She was too frightened to leave and likely hungry. Aruni and Erophin foraged truffles from the swamp and brought the haul to Jingle Jangle's keyhole-shaped cave. Inside, amid hundreds of keys and candlelight, the small goblin in a coat made entirely of keys traded the cage key for the truffles. She also shared intelligence: the brigands' camp, the Tollway, was built on wooden catwalks circling a giant tree stump to the north. And if they needed a guide to the neighboring realm of Thither, ruled by a hag called Granny Nightshade, they should seek out Clapperclaw the scarecrow near Downfall. On the way out, the grateful trees gifted the party an iron key Jingle Jangle had dropped, suggesting it might prove useful later.
+Telemy Hill rose from the swamp like a sore thumb, its slopes covered in enormous willows that swayed without wind. Five of these awakened trees shuffled forward to greet the party and told them Jingle Jangle had been attacked and robbed by brigands three days prior. She was too frightened to leave and likely hungry. Aruni and Erophin foraged truffles from the swamp and brought the haul to Jingle Jangle's keyhole-shaped cave. Inside, amid hundreds of keys and candlelight, the small goblin in a coat made entirely of keys traded the cage key for the truffles. She also shared intelligence: the brigands' camp, the Tollway, was built on wooden catwalks circling a giant tree stump to the north. And if they needed a guide to the neighboring realm of Thither, ruled by a hag called Granny Nightshade, they should seek out Clapperclaw the scarecrow near Downfall. On the way out, the grateful trees gifted the party an iron key Jingle Jangle had dropped, suggesting it might prove useful later.
 
 Returning to the tower, key in hand, the party faced the two giant constrictor snakes sleeping in the brambles near the entrance. Erophin tried diplomacy via Speak with Animals. The snakes didn't but it. The snakes woke up angry.
 
@@ -97,7 +97,7 @@ In the morning, pointed toward Downfall and reminded to *be polite, be courtly, 
 
 The stepping stones looked like boulders. The third one objected. *Who dares step upon me?* It was Gallop Doer, a rock elemental with a pedigree for being mistaken for furniture. After sheepish apologies, he consented to be jumped over.
 
-The Balloon Factory sat at the next crossing — a thatched Mickey-Mouse of a building, windows black with soot, smoke pouring from its roof. Inside, a distressed bullywug named Duke Grint (Ickrin to friends) was throwing buckets of water onto smoldering patchwork. The party joined in until the last embers died. Grint explained: a bullywug prisoner had recently escaped Downfall, and someone had set animated coals through the factory to cover the flight. Pip recognized the patched fabric as the very same material as Sir Talavar's crashed balloon — the bullywugs had built it, and had been the ones to help the faerie dragon flee Bavlorna in the first place. In thanks for the fire line, Grint pinned a brass brooch shaped like a fly to Pip's chest. *Wear it when you present yourself. It will help.*
+The Balloon Factory sat at the next crossing — a thatched Mickey-Mouse of a building, windows black with soot, smoke pouring from its roof. Inside, a distressed bullywug named Duke Grint (Ickrind to friends) was throwing buckets of water onto smoldering patchwork. The party joined in until the last embers died. Grint explained: a bullywug prisoner had recently escaped Downfall, and someone had set animated coals through the factory to cover the flight. Pip recognized the patched fabric as the very same material as Sir Talavar's crashed balloon — the bullywugs had built it, and had been the ones to help the faerie dragon flee Bavlorna in the first place. In thanks for the fire line, Grint pinned a brass brooch shaped like a fly to Pip's chest. *Wear it when you present yourself. It will help.*
 
 The Bridge of Chattering Heads stretched across a narrow channel, lined with poles. Every pole held a bullywug head. Some were still talking. All of them insulted one another loudly and without end — Downfall apparently mounted its ousted kings as commentary. One head, in parting, warned the party: *I think there's another coup in the works.* In the middle of the bridge stood a figure in a yellow straw-stuffed overcoat, topped with a pumpkin. The scarecrow. *Clapperclaw?* The pumpkin head turned with a dry wooden scrape: *This is but a poor substitute. My head — my true head — is the most glorious stag's skull. It was stolen.* Agdon had taken it, he said, and Agdon had likely given it to Bavlorna. Return it, and he would guide them to Thither. Pip asked after Vorneal Stellhour. The name meant nothing to him.
 
@@ -139,12 +139,48 @@ King Gullop received the news and the head with aristocratic equanimity. He rewa
 
 ---
 
+## Chapter 5: Tea with Bavlorna
+
+The morning began with an inventory of grievances. Bavlorna had Clapperclaw's head — so they believed — and Octavian's heart, and maybe, just maybe, everything the four of them had lost. The plan wavered between courtly diplomacy and *knock on the door and be like: hello, we got your big old book and a surprise, motherfucker*, and settled, as it usually does, somewhere in between.
+
+They climbed past the bullywug watchtower — two guards scanning the clouds for enemies they couldn't name, entirely unpersuaded that the hag their king served might qualify — and went up the clothesline to search the stilted cottage properly. It rewarded them like a nightmare's junk drawer. A balcony packed with hundreds of frogs, one of which Pip briefly borrowed while it shrieked what sounded like "Henry!" A taxidermy workshop of stitched abominations — no two animals left unmixed — with a rotting basilisk in a crate and a wooden eye in a drawer. A cupboard sealed by a rotating disc marked with a silver hourglass, holding buttons, unopened love letters, dried flowers, and a teacup-sized cauldron labeled *spit in the cauldron* (they spat; nothing happened; "witches are fake"). A tiny fabric room where Pip's Mage Hand retrieved two pin-cushion poppets — one winged, one on a little wooden horse. And twice, in the corner of Baba's eye, a small grey creature with too-long limbs, watching, then gone like smoke.
+
+The way up split in two. Pip and Baba took the spiral stairs openly — travelling witch and stubborn apprentice, book in hand — through a hall of kitschy gold-framed portraits, all of them angry or weeping, and past an oval mirror that showed each onlooker their own face wiped clean of every emotion. Erophin and Aruni went up the outside stairs under Pass Without Trace, once Aruni's attempt to smoke out the enormous wasp nest blocking the door turned into a brawl — Erophin hacked the nest to pieces while Aruni, Pip, and the birds shredded the swarm. At the top, behind a frost-furred door, the elves found a walk-in freezer and, at its center, a small wooden chest radiating cold. Inside, beating patiently in the ice: a humanoid heart. Octavian's, surely. They took the whole chest and told their host nothing.
+
+Bavlorna Blightstraw received Pip and Baba over tea, in a parlor of mold and patched furniture, her grey limbs far too long for her body, flies drifting in and out of her open mouth, two tiny copies of herself hanging on the door like pets. *"Desperation compels you to enter my home, little darlings."* With her sat a stranger in black, hat brim over her eyes — a merchant, she said, of goods "mainly of the magic," far beyond Pip's means. She cast no shadow. Nobody mentioned it.
+
+The audience was a fencing match. Bavlorna stonewalled every question about her sisters, denied having Clapperclaw's head, and claimed no knowledge of the missing things — while Baba read plainly in her face that she knew plenty. Her price for cooperation came in threes: fix the rejuvenation pool below (the source, she explained, of her beauty — its failure the cause of her cracked skin), hand over the Book of Bad Blood, and fetch a crate from a bullywug hunter in the dwellings. Do that, and she would *consider* the bargain. Before leaving, Baba asked her one private question — future, present, or past? — and received an answer whispered for her ears alone. And when Pip reached for one last unexplored door, a voice spoke into the center of his brain: *there's no need to go there.* The tingling in his skull, he noticed, is always stronger in this house.
+
+The pool, they deduced, had a tenant. Not in the water — in the well at its center. A rotten ogre tooth sacrificed to science, one acid-tested fist from Baba, and then Pip leaned over the shaft and dropped a critical Fire Bolt straight down it. The water rose. Something vast and translucent came up with it.
+
+---
+
+## Chapter 6: Into Thither
+
+The gelatinous cube heaved out of the well, skeletons and trinkets suspended in its blue mass, and the fight that followed gave the chronicle two firsts: Aruni's first wild shape — a giant constrictor snake, teeth first into the jelly — and Pip's first time being *inside* the enemy, engulfed whole and suffocating until Baba beat the cube soft and hauled him out (kicking him in the head, accidentally, on the way). When it died, fresh water came singing up the well and the pool filled clean. The hunter's "package" turned out to be the Bavlorna-marked crate they had already looted at Baron Illik's hut; they fetched it, repacked it, and delivered it upstairs with the Book of Bad Blood.
+
+Then Bavlorna, skin already smoothing, produced one more thing — there is always one more thing. Something in her possession that *might be theirs*. One more favor and she would return it. Baba lunged to stop him and missed: Pip shook the hag's hand before hearing the task. (*"I knew you were stupid."*) The job: steal a portrait of her older sister Skabatha — blindfolded, in a painting of the two of them — from a circular room in Loomlurch, a hollowed-out tree in Thither. Eight days. In return she lent them a balloon, denied everything else, and wished them a lovely trip. What made the handshake sting less: she had known what Pip lost without being told. Whatever she is holding, it might really be his.
+
+They swept the rest of the cottage — shadow-box collections, a dining room with goblin heads mounted over every door, a distillery of foul mushroom liquor, and no stag skull anywhere — then carried the frozen chest to the toadstool patch. When Octavian stepped close, the heart vanished from the ice in a fizzle of magic, and the flute stopped. *"I can feel again. I'm happy."* He paid them the only way Prismeer pays — *in the Feywild, you get what you deserve; good deeds matter more than gold* — pressing his bone double-flute, the Pipes of Haunting, into their hands. Then he led them to the Inn at the End of the Road: a cottage walking the swamp on enormous fleshy legs, warm and stew-scented inside, kept by an elderly human druid named Tsu, who has run it since the coven seized Prismeer "to give people a little bit of rest." Over dinner paid in trinkets, they learned that most of Prismeer hates the hags and fears them more, that some still work to restore the realm, and that word of Agdon's fall had traveled faster than Agdon. They slept in beds. Seven days left.
+
+The road back crossed an ancient elf-fomorian battlefield where two animated suits of armor mirrored their every move — an unwinnable staring contest the party eventually just walked away from — and ended at the Bridge of Chattering Heads, where Clapperclaw climbed into Bavlorna's balloon skull-less but delighted to guide them anyway. The mists parted onto another world. Thither: a dense primeval forest of birdsong, sunlight, fresh wind, and enormous bubbles drifting on the breeze. Aruni felt instantly at home. Clapperclaw dropped them at a cave in a stone hill, recommended one Squirt for the return trip, and headed back.
+
+In the cave sat Nib, an old man at a spinning wheel amid mountains of gold, spinning coins into thread — a cruel landlord cursed to sit forever turning his ill-gotten fortune into useful things for strangers, the apparitions of everyone he wronged flickering behind his back. He spun the party four gifts: invisible Gloves of Thievery for Pip (Baba tried twice to steal them off his fingers), Boots of Elvenkind, an Amulet of Proof against Detection and Location, and Bracers of Archery for Erophin. He also gave them Thither's grim lay of the land: Granny Nightshade's mood is read from the windup key protruding from her back — fast when pleased, slow when cross, stopped when someone is about to regret everything. Kidnapped children toil in her workshop building nightmare toys that she delivers to other worlds on a flying rocking horse. And her wanted posters offer any item from that workshop for the capture of Will of the Feywild, a boy who frees her children, protected by a treant and a crew called the Getaway Gang.
+
+The road north was pure Feywild. Three pixies begged help identifying a mysterious artifact — theories ran from *exercise bench for mice* to *troll's toothpick* — and were devastated to learn it was a door wedge; they recovered with specialty tea and the gift of a reed whistle that summons their aid. Pip recognized the fairy rings dotting the forest as doorways between places in the Feywild, though the how of them stayed lost to him. And at a ring of singing, hopping mushrooms the party stopped to dance — and Pip came away with true sight, a full day of eyes that pierce every veil.
+
+Which is how, at Little Oak — a great oak hung with a ramshackle treehouse full of escaped children ("Stand down, or face merry hell!") — Pip looked at the heroic boy from the wanted posters and saw an oni wearing him like a coat. Confronted in a whisper, Will of the Feywild confessed easily: he was once Granny Nightshade's kidnapper, until one of the other sisters cursed him and the curse warmed his heart; now he steals children *back*. His lieutenants — Bobi the dwarf, Sloane the wood elf, Zennor the orc — are workshop kids grown up, taken too young to remember home. And chasing its tail between their feet: a displacer beast cub the gang calls Star. Pip produced the mirrored ball and the cub pounced on it like an old friend — Dirlagraun's lost child, found at last. The bargain came together at once: help Will free the remaining children from Loomlurch — fifty, give or take — and Star goes home.
+
+The gang's intelligence: Loomlurch's guards are suckers for a distraction; boggles — oily creatures that feed on children's misery — haunt the workshop; and in a cell in Granny Nightshade's kitchen sits her *most hated enemy*, name unknown. But first, Will insisted, the Wayward Pool: home of a skittish unicorn named Lamorna, guarded by magic that famously cannot tell a real unicorn from a make-believe one. The gang's crude two-person unicorn costume was duly packed. On an island at the lake's center waits an iron bowl of coals; light it, and the unicorn comes. The session ended with the mist-covered lake in the distance and Aruni doing quiet math on the wild-shape logistics of a horn.
+
+---
+
 ## What We Know
 
 ### The Hourglass Coven
 Three hag sisters who overthrew Zybilna and divided Prismeer among themselves. They used something called the Cauldron of Iggwilv to freeze Zybilna in time. They hate each other but cooperated for the coup. Known members:
-- **Bavlorna Blightstraw** — rules Hither, the swampy realm the party is currently in. Lives in a cottage in Downfall. Can create tiny copies of herself.
-- **Granny Nightshade** — rules the neighboring realm of Thither.
+- **Bavlorna Blightstraw** — rules Hither from her stilted cottage above Downfall. Grey-skinned, long-limbed, flies in her open mouth; keeps tiny living copies of herself as pets. The party met her over tea, fixed her rejuvenation pool (the source of her "beauty"), returned her Book of Bad Blood, and delivered her hunter's crate. Pip has sealed a handshake bargain with her: steal Skabatha's portrait from Loomlurch within eight days, and she returns something that "might be his." She knew what Pip lost without being told. She denied having Clapperclaw's skull.
+- **Skabatha "Granny" Nightshade** — Bavlorna's older sister, rules Thither. Not yet met. A windup key protrudes from her back and betrays her mood: spinning fast when pleased, slowly when upset, stopped when her temper is lost. Kidnapped children toil in her workshop at Loomlurch building nightmare toys, which she delivers to children in other worlds on a flying rocking horse. She has posted a bounty on Will of the Feywild.
 - A third, unnamed sister.
 
 ### Zybilna (The Dormant Queen)
@@ -159,20 +195,29 @@ Mr. Light and Mr. Witch are shadar-kai (shadow elves) who made a deal: the Hourg
 - **Burly** — bugbear carnival worker. Helped orchestrate the watch heist.
 - **Candlefoot** — mime who lost his voice to a raven. Voice restored by Kettlesteam.
 - **Dirlagraun** — displacer beast. His child vanished from the carnival. Saw a blackbird.
-- **Jingle Jangle** — key-collecting goblin on Telamy Hill. Robbed by brigands.
-- **Agdon Longscarf** — haregon Brigand Prince of Prismeer. Blue scarf. Lightning fast. Defeated by the party, deposed, and permitted to slink away. Had a tribute pact with Bavlorna. Likely took Clapperclaw's stag skull and gave it to her.
-- **Clapperclaw** — scarecrow in yellow straw overcoat, currently wearing a pumpkin as a substitute head. His true head is a glorious stag skull, stolen by Agdon. Will guide the party to Thither if it is returned.
+- **Jingle Jangle** — key-collecting goblin on Telemy Hill. Robbed by brigands.
+- **Agdon Longscarf** — haregon Brigand Prince of Prismeer. Blue scarf. Lightning fast. Defeated by the party, deposed, and permitted to slink away. Had a tribute pact with Bavlorna. Stole Clapperclaw's stag skull — but Bavlorna denies having it, so its current location is a mystery. Word of his fall has spread through Hither; his whereabouts are unknown.
+- **Clapperclaw** — scarecrow in yellow straw overcoat, currently wearing a pumpkin as a substitute head. His true head is a glorious stag skull, stolen by Agdon; Bavlorna denies having it. Guided the party to Thither by balloon anyway, skull-less and cheerful, then headed back to Hither. Recommended Squirt as a return guide.
 - **King Gullop XIX** — bullywug king of Downfall. Rules from the Gazebo in a lily-flower crown, with a pet crocodile named **Snoodle**. Hates Bavlorna but will not confront her. Granted the party a boot to return to her. Also gave them the Book of Bad Blood to return to Bavlorna. Named the party Dukes of Muckstone after they foiled Illik's coup.
-- **Duke Grint ("Ickrin")** — friendly bullywug at the balloon factory. Helped the party with information. Gave Pip a brass fly brooch for presenting at court.
+- **Duke Grint ("Ickrind")** — friendly bullywug at the balloon factory. Helped the party with information. Gave Pip a brass fly brooch for presenting at court.
 - **Gallop Doer** — a rock elemental posing as a stepping stone. Easily offended but ultimately accommodating.
-- **Octavian** — blue-skinned musician found sitting among the giant toadstools, playing a sorrowful flute. Made a deal with Bavlorna; she replaced his heart with a goat's heart, leaving him emotionally numb and unable to remember what he originally lost. His real heart is believed to be stored in Bavlorna's abode — possibly inside the gelatinous cube in her upper cottage pool.
-- **Baron Illik of Mugstomp** — bullywug coup plotter. Had four guards and a plan to "accidentally" stab King Gullop. Attacked the party when negotiations failed. Defeated and killed. His head was presented to the king.
+- **Octavian** — blue-skinned musician found sitting among the giant toadstools, playing a sorrowful flute. Bavlorna had replaced his heart with a goat's. The party recovered his real heart from a frozen chest in her cottage and returned it — it restored itself with a fizzle of magic the moment he came near. He can feel again. He gifted the party the Pipes of Haunting and departed for the Inn at the End of the Road.
+- **Baron Illik of Mugstomp** — bullywug coup plotter. Had four guards and a plan to "accidentally" stab King Gullop. Attacked the party when negotiations failed. Defeated and killed. His head was presented to the king. His hut, it turned out, held the "bullywug hunter's" crate Bavlorna wanted delivered.
 - **Ribble** — bullywug courtier at the Sinking Palace. Escorted the party to the clothesline for their formal attire.
+- **The Shadowless Merchant** — a woman in black, wide hat covering her eyes, who takes tea with Bavlorna. Casts no shadow. Sells "goods, mainly of the magic" that she doubts the party can afford. Identity unknown.
+- **Tsu** — elderly human druid who runs the Inn at the End of the Road, the walking inn, since the coven took Prismeer — "to give people a little bit of rest." Raised by druid parents. Hates the hags; says most of Prismeer does too, and that some still work to restore the realm.
+- **Nib** — an old man cursed to dwell forever in a cave in Thither, spinning his ill-gotten gold into useful items for anyone who visits. A cruel landlord in life; the apparitions of those he wronged flicker behind his back. Gave the party four magic items and a full briefing on Granny Nightshade.
+- **The Pixies** — three tea-drinking pixies in the Thither woods. Gave the party a reed whistle that summons their aid, in gratitude for the identification of a door wedge.
+- **Will of the Feywild** — the "boy" on Granny Nightshade's wanted posters, leader of the Getaway Gang at Little Oak. Pip's true sight revealed him as an oni in disguise: once Skabatha's kidnapper, cursed by one of the other sisters — a curse that warmed his heart — he now frees the children he once stole. Will help the party at Loomlurch.
+- **The Getaway Gang** — escaped workshop children protected by a treant at Little Oak. Lieutenants: Bobi (boisterous dwarf), Sloane (ginger-haired wood elf), and Zennor (tenacious orc) — all taken from their homes too young to remember them.
+- **Squirt** — an animated, talkative oil can living at Little Oak. Another guide, per Clapperclaw; a candidate for the party's return trip (or a trip to Yon).
+- **Star** — the displacer beast cub at Little Oak: Dirlagraun's missing child, found at last. Recognized the mirrored ball instantly. Goes home once Loomlurch's children are freed.
+- **Lamorna** — a skittish unicorn dwelling at the Wayward Pool in Thither. Not yet met. Summoned by lighting a fire in an iron bowl of coals on the lake's island; the pool's magic cannot tell a real unicorn from a make-believe one.
 
 ### Places Visited (Hither)
 - **Broken Bridge** — the arrival point
-- **Crooked Tower** — Sir Talavar's prison
-- **Telamy Hill** — awakened willows and Jingle Jangle's key cave
+- **Slanty Tower** — Sir Talavar's prison
+- **Telemy Hill** — awakened willows and Jingle Jangle's key cave
 - **Brigand's Tollway** — Agdon's former camp, now leaderless and friendly to the party
 - **Downfall** — the bullywug settlement:
   - Stepping Stones (watch out for Gallop Doer)
@@ -180,53 +225,73 @@ Mr. Light and Mr. Witch are shadar-kai (shadow elves) who made a deal: the Hourg
   - Bridge of Chattering Heads (former kings mounted on poles)
   - The Gazebo (King Gullop XIX's court)
   - The Sinking Palace (formal attire via clothesline; clothesline leads up to Bavlorna's upper cottage)
-  - **Bavlorna's Upper Cottage** — on stilts above the clouds, reached via the Sinking Palace clothesline. Contains a gelatinous cube pool, an oval mirror (portal-like), dress dummies, a black pointy hat, and a sealed crate of hunting equipment.
-  - **Toadstool Patch** — where Octavian plays his flute
+  - **Bavlorna's Cottage** — on stilts above the clouds, reached via the Sinking Palace clothesline or a bullywug watchtower. Ground floor: the rejuvenation pool (now flowing clean — its gelatinous cube tenant destroyed), a frog balcony, a taxidermy workshop of stitched abominations, a fabric room with poppets, and a cupboard sealed with a silver hourglass sigil. Upstairs: a hall of portraits, a mirror that reflects onlookers without emotion, a freezer (which held Octavian's heart), a goblin-head dining room, a distillery, Bavlorna's parlor — and at least one door the party was telepathically warned away from.
+  - **Toadstool Patch** — where Octavian played his flute until his heart came home
   - **The Sprite Tree** — home to hostile, sarcastic sprites who shoot poisoned arrows
   - **The Huts** — a series of huts beyond the bridge; one held Baron Illik (now defeated)
+- **The Inn at the End of the Road** — a cozy inn that walks the swamps of Hither on enormous fleshy legs, stopping every mile or so. Run by Tsu. Payment in trinkets, drawings, and good deeds.
+- **The Ancient Battlefield** — a stretch of Hither littered with rusted swords from an old war between elves and fomorians. Guarded by two animated suits of armor that only mirror your own movements.
+
+### Places Visited (Thither)
+Reached by Bavlorna's balloon, with Clapperclaw as guide. A dense primeval forest realm of sunlight, birdsong, and giant drifting bubbles — Skabatha "Granny" Nightshade's domain. The realms of Prismeer, as far as the party knows: Hither, Thither, and Yon.
+- **Nib's Cave** — a torchlit cave in a stone hill where the cursed gold-spinner Nib turns his fortune into gifts
+- **The Pixie Tea Table** — three pixies, one door wedge, one reed whistle
+- **Fairy Rings** — mushroom circles that serve as doorways between places in the Feywild; Pip knows of them but not how to use them. One ring of singing mushrooms blessed Pip with a day of true sight after a dance.
+- **Little Oak** — the Getaway Gang's treehouse hideout, home of Will, the escaped children, Squirt, and Star
+- **Loomlurch** *(not yet visited)* — Granny Nightshade's lair: a hollowed-out tree housing her workshop, roughly fifty captive children, distraction-prone guards, misery-feeding boggles, a kitchen cell holding her "most hated enemy," and — in a circular room — the portrait Bavlorna wants
+- **The Wayward Pool** *(en route)* — a mist-covered lake with an island, an iron bowl of coals, and a unicorn named Lamorna
 
 ### The Soggy Court
 The party is now officially **Missaries of the Soggy Court** and **Dukes of Muckstone**. Membership required patchwork attire from the Sinking Palace clothesline and a brief audience with the king. The party is authorized to seek an audience with Bavlorna Blightstraw and to return the Book of Bad Blood to her.
 
-### The Book of Bad Blood
-A leatherbound record of grievances Bavlorna holds against residents of Downfall. The party now carries it, charged with returning it to her. Known entries include King Gullop XIX (who helped Sir Talavar escape) and a name connected to Granny Nightshade.
+### The Bargain with Bavlorna
+All three of Bavlorna's original tasks are complete: her rejuvenation pool flows clean (gelatinous cube destroyed), the Book of Bad Blood is back in her hands, and the hunter's crate was delivered. Then came *one more thing* — sealed by Pip's handshake before the task was named: steal the **portrait of Skabatha** (blindfolded, in a painting of the two sisters) from a circular room in **Loomlurch**, and deliver it within **eight days** (seven remain). In return, Bavlorna will give back something in her possession that "might be Pip's." She has already lent the party one of her balloons.
 
-### Octavian
-A blue-skinned musician sitting among the giant toadstools near the Huts. He made a deal with Bavlorna who took his heart and replaced it with a goat's heart, leaving him unable to feel anything. He no longer remembers what he originally sought to forget. His real heart is believed to be in Bavlorna's possession — the party suspects it may be in the gelatinous cube pool inside her upper cottage.
+### The Feywild's Economy
+Gold means little in Prismeer. As Octavian put it: *"In the Feywild, you get what you deserve — good deeds matter more than gold."* Meals, rooms, and favors are paid for in trinkets, kindnesses, and reciprocity.
 
 ### Party Inventory of Note
 - Mr. Witch's pocket watch
 - Sir Talavar's sword (+1 dagger)
 - A mysterious iron key from the awakened trees (now Baba's keychain, strung with a carved wooden sprite wine-charm)
-- Dirlagraun's mirrored ball
+- Dirlagraun's mirrored ball — joyfully recognized by Star at Little Oak
 - Erophin's Charm of the Monarch (butterfly wings/flight, 3 uses — 2 spent)
 - A boot from King Gullop, to be returned to Bavlorna
-- The Book of Bad Blood — a Bavlorna grudge ledger; to be returned to her
+- The **Pipes of Haunting** — Octavian's bone double-flute; frightening music, three times a day
+- **Gloves of Thievery** (Pip) — invisible when worn; +5 to sleight of hand and lockpicking. From Nib.
+- **Boots of Elvenkind** — silent footsteps. From Nib.
+- **Amulet of Proof against Detection and Location** — blocks scrying and divination. From Nib.
+- **Bracers of Archery** (Erophin) — +2 longbow damage. From Nib.
+- A **reed whistle** from the pixies — blow it and they will come
+- The Getaway Gang's crude **two-person unicorn costume** (on loan)
 - A brass fly brooch from Duke Grint (worn at the Soggy Court)
-- A rotten ogre tooth etched with an Elvish moon glyph
 - A tinted green monocle (shows everything green)
 - A small wooden magnifying glass
+- A wooden eye from Bavlorna's taxidermy workshop
+- Two pin-cushion poppets from Bavlorna's fabric room — one winged, one mounted on a little wooden horse (Baba's)
 - Baba's "bunny brand" — a glowing burnt mark on her arm from Agdon's branding iron
-- Baba's cape of moss (from Bavlorna's hunting crate)
-- Erophin's heavy crossbow (from Bavlorna's hunting crate)
-- A hunting trap (from Bavlorna's hunting crate)
-- A sealed box of seven dead woodland creatures (purpose unknown)
+- Baba's cape of moss (Bavlorna didn't want it back)
+- Erophin's heavy crossbow
+- A rusty longsword and half-worn club from the ancient battlefield
+- *(Spent: the rotten ogre tooth with the Elvish moon glyph — sacrificed to the well as a depth gauge)*
 
 ## Open Threads
 
+- **Seven days remain** to steal Skabatha's portrait from Loomlurch and deliver it to Bavlorna.
+- What does Bavlorna hold that "might be Pip's" — and how did she know what he lost without being told?
+- How to free **roughly fifty children** from Loomlurch (and grab a painting on the way out): distractible guards, misery-feeding boggles, and Granny Nightshade herself stand in the way.
+- Who is the prisoner in **Granny Nightshade's kitchen** — her "most hated enemy"?
+- Can the party win over **Lamorna**, the unicorn of the Wayward Pool — and is a unicorn's horn what Mr. Light meant by "the alicorn"?
+- Who is the **shadowless merchant** taking tea with Bavlorna?
+- Where is **Clapperclaw's stag skull**, if Bavlorna truly doesn't have it?
+- What answer did Bavlorna whisper to Baba's *future, present, or past* question?
+- What lies behind the door in Bavlorna's cottage that Pip was telepathically warned away from — and who spoke into his mind?
 - What did each party member lose, and where in Prismeer can they recover it?
 - Who is Vorneal Stellhour, and is he Pip's lost mentor? No one in Downfall has heard the name.
-- What is the alicorn, and where can it be found?
 - What is the "rule of three"?
-- The party must now face **Bavlorna Blightstraw** — armed with a book, a boot, and official titles. What will she demand, and what will they take from her?
-- How do they get **Clapperclaw's stag skull** back — is it in Bavlorna's cottage?
-- How do they retrieve **Octavian's heart** from inside the gelatinous cube in Bavlorna's pool, and what will it cost?
-- What does the Elvish moon glyph on the ogre tooth mean?
 - Who was the escaped bullywug prisoner, who helped him, and where is he now?
-- Why does King Gullop want a boot returned to Bavlorna? What does the gesture mean?
+- Why does King Gullop want a boot returned to Bavlorna? (The party keeps forgetting to hand it over.)
 - What does the iron key unlock?
 - Who was the masked woman in the Hall of Illusions who asked about regrets?
 - What is the connection between the raven/blackbird and the disappearances?
-- Where is Dirlagraun's missing child?
-- What is Pip's tingling sensation in Prismeer?
-- What are the seven dead woodland creatures in Bavlorna's sealed box used for?
+- What is Pip's tingling sensation in Prismeer, and why does it intensify inside Bavlorna's cottage?

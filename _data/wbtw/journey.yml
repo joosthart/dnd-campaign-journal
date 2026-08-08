@@ -2,7 +2,7 @@
 # Add new stops as sessions are played. Only include discovered locations.
 #
 # Types: region, stop, line, portal
-# Regions: carnival, hither, hostile
+# Regions: carnival, hither, thither, hostile
 # Categories: Landmark, Location, Dangerous
 
 - type: region
@@ -203,7 +203,7 @@
 - type: stop
   region: hither
   category: Landmark
-  name: Crooked Tower
+  name: Slanty Tower
   short: "Sir Talavar's prison. Two giant snakes. The party's first real combat."
   long: >-
     A crumbling stone tower wrapped in dark branches, leaning at an alarming
@@ -223,7 +223,7 @@
 - type: stop
   region: hither
   category: Landmark
-  name: Telamy Hill
+  name: Telemy Hill
   short: "Awakened willows, Jingle Jangle's key cave, and foraged truffles."
   long: >-
     Rose from the swamp 'like a sore thumb,' covered in enormous willows that
@@ -287,7 +287,7 @@
   short: "A thatched workshop where the bullywugs build patchwork balloons."
   long: >-
     A Mickey-Mouse-shaped thatched building, windows black with soot, smoke
-    pouring from the roof. Duke Grint ('Ickrin'), a distressed bullywug, was
+    pouring from the roof. Duke Grint ('Ickrind'), a distressed bullywug, was
     throwing buckets of water onto smoldering patchwork when the party arrived.
     A prisoner had recently escaped and someone had set animated coals through
     the factory to cover the flight. Pip recognized the fabric: these were the
@@ -386,3 +386,141 @@
     ordered to let swallow them; one holding Baron Illik of Mugstomp and his four
     bullywug guards, where a brutal fight left Pip at 0 HP and Illik dead.
   session: 4
+
+- type: line
+  region: hither
+
+- type: stop
+  region: hostile
+  category: Dangerous
+  name: "Bavlorna's Den"
+  short: "Tea with the hag herself — taxidermy horrors, a shadowless merchant, and a cube in the well."
+  long: >-
+    The full tour of Bavlorna's stilted cottage. Downstairs: a balcony of hundreds
+    of frogs, a taxidermy workshop of stitched abominations, a cupboard sealed
+    with a silver hourglass sigil, and pin-cushion poppets in a fabric room.
+    Upstairs: a hall of weeping portraits, a mirror that reflects onlookers
+    without emotion, a freezer hiding Octavian's beating heart — and the parlor,
+    where Bavlorna Blightstraw took tea with a merchant who casts no shadow.
+    ('Desperation compels you to enter my home, little darlings.') The party
+    agreed to three tasks, destroyed the gelatinous cube lodged in her
+    rejuvenation well (it engulfed Pip; Aruni wild shaped for the first time),
+    and Pip sealed a blind handshake bargain: Skabatha's portrait from Loomlurch
+    within eight days, for something that 'might be his.'
+  session: 5
+
+- type: line
+  region: hither
+
+- type: stop
+  region: hither
+  category: Location
+  name: "The Inn at the End of the Road"
+  short: "A walking inn on giant fleshy legs. Stew, plum pie, and druid gossip."
+  long: >-
+    A cozy cottage that strides through the swamp on enormous fleshy legs,
+    stopping every mile or so — travelers normally search for ages, but it found
+    the party. Run by Tsu, an elderly human druid, since the coven seized
+    Prismeer. Payment in trinkets and kindness. Octavian, heart newly restored,
+    parted ways here. The party learned most of Prismeer hates the hags but
+    fears them more, slept in real beds, and woke with seven days left on
+    Bavlorna's deadline.
+  session: 6
+
+- type: line
+  region: hither
+
+- type: stop
+  region: hither
+  category: Location
+  name: "Ancient Battlefield"
+  short: "Rusted swords from an elf–fomorian war, guarded by armor that mirrors you."
+  long: >-
+    A stretch of marsh littered with rusted, broken weapons — the remains,
+    Pip recalled, of an ancient war between elves and fomorians, the misshapen
+    giants. Two animated suits of armor stand eternal watch, mimicking the exact
+    movements of anyone who engages them. After a few futile swings and one
+    experimental hug from Baba, the party scavenged a rusty longsword and half
+    a club and left them to their rehearsal.
+  session: 6
+
+# ═══ BALLOON CROSSING ═══
+
+- type: portal
+  label: "By Balloon<br>into Thither"
+
+# ═══ PRISMEER — THITHER ═══
+
+- type: region
+  region: thither
+  name: "Prismeer — Thither"
+  sub: "Session 6 — The forest splinter"
+
+- type: stop
+  region: thither
+  category: Landmark
+  name: "Nib's Cave"
+  short: "A cursed gold-spinner who turns his fortune into gifts for strangers."
+  long: >-
+    A torchlit cave in a stone hill where Clapperclaw's balloon route ended.
+    Inside sits Nib, an old man at a spinning wheel amid mountains of gold,
+    spinning coins into golden thread — a cruel landlord cursed to turn his
+    ill-gotten fortune into useful items for anyone who visits, forever, while
+    the apparitions of those he wronged flicker behind his back. He spun the
+    party Gloves of Thievery, Boots of Elvenkind, an Amulet of Proof against
+    Detection and Location, and Bracers of Archery — and briefed them on Granny
+    Nightshade's mood-key, her workshop of stolen children, and the bounty on
+    Will of the Feywild.
+  session: 6
+
+- type: line
+  region: thither
+
+- type: stop
+  region: thither
+  category: Location
+  name: "The Pixie Tea Table"
+  short: "Three pixies, one unidentified artifact, one devastating answer: a door wedge."
+  long: >-
+    Three pixies at a tiny tea table, hotly debating a mysterious artifact —
+    an exercise bench for mice? a troll's toothpick? a slice of cake for a
+    trilliant? The party's identification (door wedge) was met with heartbreak,
+    then hospitality: specialty tea foraged with Aruni, and the gift of a reed
+    whistle that summons the pixies' aid.
+  session: 6
+
+- type: line
+  region: thither
+
+- type: stop
+  region: thither
+  category: Location
+  name: "Fairy Rings"
+  short: "Mushroom doorways between places in the Feywild — and one ring that sings."
+  long: >-
+    Perfect circles of mushrooms dotting the Thither woods. Pip recognized them
+    as ways to travel between places in the Feywild, though how to use them
+    stayed stubbornly beyond his memory. At one ring of singing, grinning,
+    hopping mushrooms the party stopped to dance — and Pip came away blessed
+    with true sight for a full day, eyes that pierce illusion and peer into the
+    ethereal.
+  session: 6
+
+- type: line
+  region: thither
+
+- type: stop
+  region: thither
+  category: Landmark
+  name: "Little Oak"
+  short: "The Getaway Gang's treehouse — Will unmasked, and Dirlagraun's child found."
+  long: >-
+    A great oak hung with a ramshackle treehouse, swarming with children freed
+    from Granny Nightshade's workshop. ('Stand down, or face merry hell!') Here
+    Pip's true sight unmasked Will of the Feywild as an oni — a reformed
+    kidnapper whose curse warmed his heart — and Pip's mirrored ball unmasked
+    the gang's displacer beast cub, Star, as Dirlagraun's long-lost child. A
+    bargain was struck: free Loomlurch's remaining children, and Star goes home.
+    The party left with a two-person unicorn costume and a heading for the
+    Wayward Pool.
+  session: 6

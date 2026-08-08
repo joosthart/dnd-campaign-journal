@@ -33,19 +33,19 @@ Their spokesman, Jebek, cheerfully declared it a robbery. But these brigands wer
 
 Pip recoiled -- he'd already lost memories at the carnival. Baba deadpanned that she had no happy memories at all, which genuinely seemed to unsettle the brigands. When diplomacy stalled, the party shifted to intimidation. The rolls landed hard -- 18s across the board -- and the brigands' bravado evaporated. They turned tail and vanished into the mist. Baba took credit: "Bunnies are scared of cats."
 
-### The Crooked Tower and Sir Talavar
+### The Slanty Tower and Sir Talavar
 
 Navigating through the thick, shifting mist (holding a rope for safety, at Baba's nervous insistence), the party found the crooked tower -- a crumbling stone structure wrapped in dark branches, leaning at an alarming angle. Tangled in the branches at the top, about thirty feet up, hung the woven basket of the crashed balloon they'd spotted earlier.
 
 A small, refined voice called down: "Psst! You there? I need your help!" It was **Sir Talavar**, a violet faerie dragon and loyal servant of the Summer Queen. He explained he'd been making a daring escape from Bavlorna Blightstraw when an ill wind sent his balloon crashing into the tower. His pilot, the bullywug Wigglewog, had not survived. Now Sir Talavar was trapped in a silver birdcage, and he needed to deliver urgent news to his queen.
 
-Erophin activated the Charm of the Monarch -- sprouting colorful butterfly wings with a grumpy expression that delighted the others -- and flew up to investigate. He found the basket, the cage, and the unfortunate Wigglewog. Sir Talavar explained that the cage could only be opened with a special key held by a goblin named **Jingle Jangle**, who lived atop nearby Telamy Hill. In exchange for his freedom, he offered his sword -- dagger-sized to the party.
+Erophin activated the Charm of the Monarch -- sprouting colorful butterfly wings with a grumpy expression that delighted the others -- and flew up to investigate. He found the basket, the cage, and the unfortunate Wigglewog. Sir Talavar explained that the cage could only be opened with a special key held by a goblin named **Jingle Jangle**, who lived atop nearby Telemy Hill. In exchange for his freedom, he offered his sword -- dagger-sized to the party.
 
 Erophin flew back down and relayed the information, somewhat garbled. ("Jingle Jangle is stuck in a cage!" "What? Jingle Jangle is in the cage?" "No -- Sir Tabular -- Sir Talavar -- he's the one in the cage!") The party sorted it out and set off for the hill.
 
-### Telamy Hill and Jingle Jangle
+### Telemy Hill and Jingle Jangle
 
-Telamy Hill rose from the swamp like a sore thumb, its slopes covered in enormous willow trees that swayed without wind. As the party climbed, five of these awakened trees shuffled forward to greet them: "Welcome to Telamy Hill. How long are you planning to stay?"
+Telemy Hill rose from the swamp like a sore thumb, its slopes covered in enormous willow trees that swayed without wind. As the party climbed, five of these awakened trees shuffled forward to greet them: "Welcome to Telemy Hill. How long are you planning to stay?"
 
 "Short," the party promised.
 
@@ -90,7 +90,7 @@ Sir Talavar bid the party farewell with a courtly bow and flew away into the mis
 
 ### Toward the Tollway
 
-The party debated their next move. Downfall seemed like the destination -- it's where Bavlorna lived, where answers might be found, and where Clapperclaw the scarecrow guide could be located. The Brigand's Tollway lay between them and their goal, north of Telamy Hill.
+The party debated their next move. Downfall seemed like the destination -- it's where Bavlorna lived, where answers might be found, and where Clapperclaw the scarecrow guide could be located. The Brigand's Tollway lay between them and their goal, north of Telemy Hill.
 
 They set off through the swamp, and as the mist parted, rickety wooden catwalks came into view -- stretching over a deep bog, supported by large tree trunks, climbing upward into the murk. The Brigand's Tollway loomed before them.
 

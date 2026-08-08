@@ -96,8 +96,10 @@
     child vanished from the carnival without a trace; he saw a blackbird nearby.
     The party recovered his most treasured possession — a mirrored ball that had
     been his missing child's favorite toy — after a boy named Viro stole it.
+    In session 6 the party found his child alive at Little Oak in Thither,
+    sheltered by the Getaway Gang under the name Star.
   first_session: 1
-  last_session: 1
+  last_session: 6
 
 - name: Kettlesteam
   role: Kenku warlock of Zybilna
@@ -144,33 +146,42 @@
 - name: Bavlorna Blightstraw
   role: Hag of the Hourglass Coven
   faction: Hourglass Coven
-  location: Downfall
+  location: Bavlorna's Cottage, Downfall
   status: hostile
-  short: Rules Hither from a cottage in Downfall. Can create tiny copies of herself.
+  short: The hag of Hither. Met over tea. Holds something that "might be Pip's."
   long: >-
-    One of the three hag sisters of the Hourglass Coven, ruling the splinter realm
-    of Hither from a cottage at the heart of Downfall. The party has not yet met
-    her face to face, but they have been inside her upper cottage (reached via the
-    Sinking Palace clothesline) — finding a gelatinous cube pool, an oval mirror,
-    dress dummies, a black pointy hat, and a crate of hunting gear. She replaced
-    Octavian's heart with a goat's heart, leaving him emotionally numb. The party
-    now carries her Book of Bad Blood and has a boot to return to her. Sir Talavar
-    warned that she can create tiny minion copies of herself.
+    One of the three hag sisters of the Hourglass Coven, ruling Hither from her
+    stilted cottage above Downfall. Grey-skinned and grotesque, with absurdly
+    long lanky limbs and flies drifting in and out of her open mouth; tiny living
+    copies of herself cling to her door like pets. The party met her over herbal
+    tea, completed her three tasks (fixed her rejuvenation pool by destroying the
+    gelatinous cube in its well, returned the Book of Bad Blood, delivered the
+    hunter's crate) — and then Pip shook her hand on a blind bargain: steal the
+    portrait of her sister Skabatha from Loomlurch within eight days, and she
+    returns something that "might be his." She knew what Pip lost without being
+    told. She denied having Clapperclaw's skull, lent the party a balloon, and
+    keeps the company of a merchant who casts no shadow.
   first_session: 2
-  last_session: 4
+  last_session: 6
 
-- name: Granny Nightshade
+- name: Granny Nightshade (Skabatha)
   role: Hag of the Hourglass Coven
   faction: Hourglass Coven
-  location: Thither
+  location: Loomlurch, Thither
   status: hostile
-  short: Rules the neighbouring realm of Thither. Not yet met.
+  short: Rules Thither from Loomlurch. A windup key in her back betrays her mood.
   long: >-
-    One of the three hag sisters of the Hourglass Coven. Rules the neighbouring
-    splinter realm of Thither. The party hopes to reach her domain via Clapperclaw
-    once they recover his stolen head.
+    Bavlorna's older sister, ruling the forest realm of Thither from Loomlurch,
+    a hollowed-out tree. A windup key protrudes from her back and reveals her
+    mood — spinning fast when she's pleased, slowly when upset, stopped when her
+    temper is lost. Kidnapped children toil in her workshop building creepy toys,
+    which she delivers to children in other worlds on a flying rocking horse to
+    fill their heads with nightmares. She has posted a bounty on Will of the
+    Feywild and keeps her "most hated enemy" imprisoned in a cell in her kitchen.
+    Bavlorna wants a portrait of her — blindfolded, in a painting of the two
+    sisters — stolen from Loomlurch's circular room.
   first_session: 2
-  last_session: 2
+  last_session: 6
 
 - name: The Third Sister
   role: Hag of the Hourglass Coven
@@ -208,7 +219,7 @@
   short: Violet faerie dragon, freed from a silver birdcage. Carrying news to the Summer Queen.
   long: >-
     A violet faerie dragon and loyal servant of the Summer Queen, escaping
-    Bavlorna in a patchwork balloon when an ill wind crashed it into the Crooked
+    Bavlorna in a patchwork balloon when an ill wind crashed it into the Slanty
     Tower. The party freed him from a silver birdcage in exchange for his sword
     (a +1 dagger). He shared the truth of the Hourglass Coven and, in private,
     spoke to Pip of a fae bladesinger named Vorneal Stellhour. Flew off to report
@@ -219,38 +230,38 @@
 - name: Wigglewog
   role: Bullywug pilot
   faction: Soggy Court
-  location: Crooked Tower
+  location: Slanty Tower
   status: deceased
   short: Sir Talavar's balloon pilot. Killed in the crash.
   long: >-
     A bullywug who served as Sir Talavar's balloon pilot during the escape from
-    Bavlorna. Killed when the balloon crashed into the Crooked Tower.
+    Bavlorna. Killed when the balloon crashed into the Slanty Tower.
   first_session: 2
   last_session: 2
 
 - name: Jingle Jangle
-  role: Key-collecting goblin of Telamy Hill
+  role: Key-collecting goblin of Telemy Hill
   faction: Hither
-  location: Telamy Hill
+  location: Telemy Hill
   status: ally
   short: Wears a coat made of keys. Traded the cage key for foraged truffles.
   long: >-
     A small goblin in a coat made entirely of keys, hence the name. Lives in a
-    keyhole-shaped cave at the top of Telamy Hill, surrounded by hundreds of keys
+    keyhole-shaped cave at the top of Telemy Hill, surrounded by hundreds of keys
     and candlelight. She had been robbed by Agdon's brigands three days before
     the party arrived. Traded the key to Sir Talavar's cage for a haul of foraged
     truffles, and shared intel about the Tollway and Clapperclaw.
   first_session: 2
   last_session: 2
 
-- name: The Awakened Willows of Telamy Hill
+- name: The Awakened Willows of Telemy Hill
   role: Five sentient trees
   faction: Hither
-  location: Telamy Hill
+  location: Telemy Hill
   status: ally
   short: Welcomed the party, gave them a mysterious iron key as thanks.
   long: >-
-    Five enormous willows on Telamy Hill that sway without wind and shuffle to
+    Five enormous willows on Telemy Hill that sway without wind and shuffle to
     greet visitors. Grateful that the party helped Jingle Jangle, they presented
     them with a mysterious iron key — "it might prove useful later on."
   first_session: 2
@@ -261,7 +272,7 @@
 - name: Agdon Longscarf
   role: Former Brigand Prince of Prismeer
   faction: Brigand Clan
-  location: Brigand's Tollway
+  location: Unknown — slunk into the mist
   status: defeated
   short: Six-foot blue scarf. Branding iron. Defeated and deposed by the party.
   long: >-
@@ -271,9 +282,11 @@
     invisible. Defeated by the party on the Tollway catwalks — Erophin's Ensnaring
     Strike pinned him after Aruni's hare familiar tracked him through the marsh.
     Confessed to a tribute pact with Bavlorna and was permitted to slink into the
-    mist. The clan accepted the regime change with quiet relief.
+    mist. The clan accepted the regime change with quiet relief. Word of his fall
+    has since spread through Hither; his whereabouts remain unknown. He stole
+    Clapperclaw's stag skull, but Bavlorna denies having it — so where is it?
   first_session: 2
-  last_session: 3
+  last_session: 6
 
 - name: Jebek
   role: Brigand spokesman
@@ -335,7 +348,7 @@
   first_session: 4
   last_session: 4
 
-- name: Duke Grint ("Ickrin")
+- name: Duke Grint ("Ickrind")
   role: Bullywug at the Balloon Factory
   faction: Soggy Court
   location: Downfall, Balloon Factory
@@ -354,18 +367,19 @@
 - name: Clapperclaw
   role: Scarecrow guide
   faction: Downfall
-  location: Bridge of Chattering Heads, Downfall
+  location: Returning to Hither
   status: ally
-  short: Pumpkin-headed scarecrow. Will guide the party to Thither once his stag skull is returned.
+  short: Pumpkin-headed scarecrow. Guided the party to Thither by balloon — skull still missing.
   long: >-
     A scarecrow in a yellow straw-stuffed overcoat, currently topped with a pumpkin
-    as a "poor substitute" for his true head — a glorious stag's skull that was
-    stolen by Agdon and probably given to Bavlorna. Stands on the Bridge of
-    Chattering Heads bickering with the mounted former kings. Will guide the party
-    to Thither once his head is recovered. Did not recognise the name Vorneal
-    Stellhour.
+    as a "poor substitute" for his true head — a glorious stag's skull stolen by
+    Agdon. Bavlorna denies having it, so its whereabouts are a mystery. Despite the
+    unfinished errand, he cheerfully guided the party across the mists to Thither
+    aboard Bavlorna's balloon, navigating by feel, then headed back — recommending
+    an animated oil can named Squirt for the return trip. Did not recognise the
+    name Vorneal Stellhour.
   first_session: 3
-  last_session: 3
+  last_session: 6
 
 - name: Gallop Doer
   role: Rock elemental of the Stepping Stones
@@ -395,23 +409,22 @@
   last_session: 3
 
 - name: Octavian
-  role: Heartless musician
+  role: Musician, heart restored
   faction: Downfall
-  location: Downfall, Toadstool Patch
-  status: neutral
-  short: Blue-skinned flute player. Bavlorna replaced his heart with a goat's.
+  location: The Inn at the End of the Road
+  status: ally
+  short: His stolen heart was returned by the party. "I can feel again. I'm happy."
   long: >-
-    A slender figure with blue skin and black hair, found sitting among the giant
-    grey-blue toadstools near the huts, playing a sorrowful flute melody. He came
-    to Downfall seeking magic to help him forget something painful, and instead
-    struck a deal with Bavlorna who took more than agreed — replacing his heart
-    with a goat's heart. The substitute keeps him alive but leaves him unable to
-    feel anything, and he can no longer even remember what he originally lost.
-    His real heart is believed to be stored in Bavlorna's abode, possibly inside
-    the gelatinous cube pool in her upper cottage. The party promised to try to
-    recover it.
+    A slender figure with blue skin and black hair, found playing a sorrowful
+    flute among the giant toadstools. Bavlorna had replaced his heart with a
+    goat's, leaving him unable to feel anything. The party recovered his real
+    heart from a frost-covered chest in Bavlorna's freezer and brought it to
+    him — it restored itself in a fizzle of magic the moment he came near. He
+    can feel again. He gifted the party his bone double-flute, the Pipes of
+    Haunting, taught them that Prismeer runs on good deeds rather than gold,
+    led them to the Inn at the End of the Road, and went his own way.
   first_session: 4
-  last_session: 4
+  last_session: 6
 
 - name: Baron Illik of Mugstomp
   role: Defeated bullywug coup plotter
@@ -429,7 +442,161 @@
   first_session: 4
   last_session: 4
 
+# ─── Hither — On the Road ──────────────────────────────────────────────────
+
+- name: Tsu
+  role: Keeper of the walking inn
+  faction: Hither
+  location: The Inn at the End of the Road
+  status: ally
+  short: Elderly human druid who runs the inn that walks the swamp on fleshy legs.
+  long: >-
+    An elderly human woman behind the bar of the Inn at the End of the Road — a
+    cottage that strides through Hither on enormous fleshy legs, pausing every
+    mile or so. Raised by two druids and a druid herself, she has run the inn
+    since the Hourglass Coven seized Prismeer, "to give people a little bit of
+    rest." Accepts trinkets and kindness as payment. She hates the hags, says
+    most of Prismeer does too, believes the coven trapped Zybilna, and hears
+    that some still work to restore the realm to its former glory. Warned the
+    party away from the noxious marsh that smells like old cheese.
+  first_session: 6
+  last_session: 6
+
+# ─── Thither ────────────────────────────────────────────────────────────────
+
+- name: Nib
+  role: Cursed gold-spinner
+  faction: Thither
+  location: Nib's Cave, Thither
+  status: ally
+  short: Spins his ill-gotten gold into magic gifts. Haunted by those he wronged.
+  long: >-
+    An old man at a spinning wheel, surrounded by mountains of gold, in a torchlit
+    cave in a stone hill. A cruel landlord in life, he exploited his tenants —
+    and when he finally sought to make amends, he was cursed to dwell forever in
+    the cave, spinning his gold into useful items for anyone who comes his way.
+    The restless apparitions of those he hurt flicker behind his back; he cannot
+    bear to look at them. He spun the party four magic items (Gloves of Thievery,
+    Boots of Elvenkind, an Amulet of Proof against Detection and Location, and
+    Bracers of Archery) and briefed them on Granny Nightshade: her mood-key, her
+    workshop of stolen children, her flying rocking horse, and her bounty on Will
+    of the Feywild. Warned them not to touch his coins — the curse might come
+    with them.
+  first_session: 6
+  last_session: 6
+
+- name: The Pixies
+  role: Tea-drinking connoisseurs of mysterious artifacts
+  faction: Thither
+  location: The Thither woods
+  status: ally
+  short: Three pixies. Gave the party a reed whistle in thanks for identifying a door wedge.
+  long: >-
+    Three pixies discovered around a tiny tea table, hotly debating the nature of
+    a mysterious artifact — an exercise bench for mice? a troll's toothpick? a
+    slice of cake for a trilliant? The party gently identified it as a door wedge.
+    In gratitude the pixies brewed a specialty tea with Aruni's foraging help and
+    gifted the party a reed whistle: blow it, and they will come.
+  first_session: 6
+  last_session: 6
+
+- name: Lamorna
+  role: Unicorn of the Wayward Pool
+  faction: Thither
+  location: The Wayward Pool
+  status: unknown
+  short: A skittish unicorn. Summoned by lighting a fire in an iron bowl on the lake's island.
+  long: >-
+    A unicorn dwelling at the mist-covered Wayward Pool. The pool's protective
+    magic famously cannot tell a real unicorn from a make-believe one — hence the
+    Getaway Gang's two-person unicorn costume. A tiny iron bowl of fresh coals on
+    the island at the lake's center summons her when lit. She was too frightened
+    to help the Getaway Gang; the party hopes to do better.
+  first_session: 6
+  last_session: 6
+
+# ─── The Getaway Gang ───────────────────────────────────────────────────────
+
+- name: Will of the Feywild
+  role: Leader of the Getaway Gang
+  faction: Getaway Gang
+  location: Little Oak, Thither
+  status: ally
+  short: The boy on the wanted posters — unmasked by Pip's true sight as an oni with a warmed heart.
+  long: >-
+    The most wanted "boy" in Thither, with a bounty from Granny Nightshade of any
+    item in her workshop. He frees the children she kidnaps and shelters them at
+    Little Oak under a treant's protection. Pip's true sight revealed the truth
+    beneath the disguise: Will is an oni — once Granny Nightshade's own kidnapper,
+    until one of the other sisters cursed him and the curse warmed his heart. He
+    cannot take the disguise off. He agreed to help the party at Loomlurch, shared
+    its defenses (distractible guards, misery-feeding boggles, a mystery prisoner
+    in the kitchen), and pointed them first to Lamorna at the Wayward Pool.
+  first_session: 6
+  last_session: 6
+
+- name: The Getaway Gang
+  role: Escaped workshop children
+  faction: Getaway Gang
+  location: Little Oak, Thither
+  status: ally
+  short: Bobi the dwarf, Sloane the wood elf, Zennor the orc — and dozens of rescued kids.
+  long: >-
+    The children Will has freed from Granny Nightshade's workshop, hiding out in
+    a ramshackle treehouse at Little Oak. The elder three — Bobi, a boisterous
+    male dwarf; Sloane, a ginger-haired female wood elf; and Zennor, a tenacious
+    female orc — were taken from their homes so young they can't remember where
+    they came from. Roughly fifty children are believed to remain captive at
+    Loomlurch; the party has agreed to help free them.
+  first_session: 6
+  last_session: 6
+
+- name: Squirt
+  role: Animated oil can, guide
+  faction: Getaway Gang
+  location: Little Oak, Thither
+  status: ally
+  short: A talkative animated oil can. Knows the way to Yon. Toot toot.
+  long: >-
+    An animated, extremely chatty oil can living on a cushion in the Little Oak
+    treehouse, brought there by Will himself. Recommended by Clapperclaw as a
+    guide — Squirt claims he can certainly help travelers get to Yon. Does not
+    see the world the way others do, does not grant wishes, and is not an oil
+    lamp, thank you very much.
+  first_session: 6
+  last_session: 6
+
+- name: Star (Dirlagraun's Child)
+  role: Displacer beast cub
+  faction: Getaway Gang
+  location: Little Oak, Thither
+  status: ally
+  short: Dirlagraun's missing child — found alive at Little Oak. Recognized the mirrored ball.
+  long: >-
+    The displacer beast cub sheltered by the Getaway Gang, who named it Star. When
+    Pip produced Dirlagraun's mirrored ball, the cub lit up and pounced on its old
+    favorite toy — confirming this is the child who vanished from the Witchlight
+    Carnival. Star doesn't speak yet. The party struck a deal with Will: help free
+    the remaining children from Loomlurch, and Star goes home to Dirlagraun.
+  first_session: 6
+  last_session: 6
+
 # ─── Mysteries ─────────────────────────────────────────────────────────────
+
+- name: The Shadowless Merchant
+  role: Merchant of magical goods
+  faction: Mysterious
+  location: Bavlorna's Cottage (last seen)
+  status: unknown
+  short: A woman in black who takes tea with Bavlorna — and casts no shadow.
+  long: >-
+    A stranger in black with a wide witch's hat covering her eyes, found twice
+    taking tea in Bavlorna's parlor. She introduced herself as a merchant "of
+    goods, anything you'd like, mainly of the magic," recognized Pip as a magic
+    user at a glance, and doubted the party could afford what she sells. Both
+    Pip and Baba noticed the same impossible detail: she casts no shadow.
+  first_session: 5
+  last_session: 6
 
 - name: Vorneal Stellhour
   role: Fae bladesinger from Prismeer
@@ -445,14 +612,3 @@
   first_session: 2
   last_session: 3
 
-- name: Dirlagraun's Child
-  role: Missing displacer beast
-  faction: Mysterious
-  location: Unknown
-  status: missing
-  short: Vanished from the carnival. A blackbird was seen nearby.
-  long: >-
-    Dirlagraun's child, who vanished from the Witchlight Carnival without a trace.
-    The only clue: Dirlagraun saw a blackbird near where the child had last been.
-  first_session: 1
-  last_session: 1

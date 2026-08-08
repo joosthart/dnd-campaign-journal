@@ -68,7 +68,7 @@ The stones that crossed the pond looked like ordinary boulders. Baba hopped conf
 
 ### The Balloon Factory
 
-The next stop was a thatched Mickey-Mouse-shaped building with black-scorched windows, pouring smoke from its roof. Inside, an anguished bullywug was throwing buckets of water onto smoldering piles of patched fabric. Papers and designs had burned. The party pitched in, slinging water until the last embers died. The grateful bullywug introduced himself as **Duke Grint** -- "Ickrin" -- and explained that a prisoner had recently escaped Downfall, a bullywug "wiggle walk" who'd been captured in time. Someone had set animated coals loose through the factory. He suspected the escape was connected.
+The next stop was a thatched Mickey-Mouse-shaped building with black-scorched windows, pouring smoke from its roof. Inside, an anguished bullywug was throwing buckets of water onto smoldering piles of patched fabric. Papers and designs had burned. The party pitched in, slinging water until the last embers died. The grateful bullywug introduced himself as **Duke Grint** -- "Ickrind" -- and explained that a prisoner had recently escaped Downfall, a bullywug "wiggle walk" who'd been captured in time. Someone had set animated coals loose through the factory. He suspected the escape was connected.
 
 As Pip looked around, he recognized the patchwork cloth -- it was the same fabric as Sir Talavar's crashed balloon. This was where the bullywugs built them. This was where their faerie dragon ally had been helped to freedom.
 
@@ -124,7 +124,7 @@ The session ended at the doors of the Sinking Palace -- the next step toward joi
 
 - **Agdon Longscarf** was defeated, spared, and deposed. His brigand clan no longer threatens the Tollway.
 - Agdon confirmed: the brigands had a **tribute pact with Bavlorna Blightstraw**. The stolen goods went to her.
-- **Duke Grint** ("Ickrin") -- a friendly bullywug at the balloon factory -- gave Pip a brass fly brooch to help at court.
+- **Duke Grint** ("Ickrind") -- a friendly bullywug at the balloon factory -- gave Pip a brass fly brooch to help at court.
 - **Clapperclaw** the scarecrow will guide the party to Thither, but only if they retrieve his **stag skull** -- his true head, which Agdon apparently gave to Bavlorna.
 - **King Gullop XIX** rules Downfall from the Gazebo. His pet crocodile is **Snoodle**. He hates Bavlorna but will not confront her.
 - To speak with Bavlorna, the party must **join the Soggy Court** -- which requires proper attire and paperwork from the **Sinking Palace**.

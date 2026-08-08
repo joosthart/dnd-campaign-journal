@@ -24,4 +24,12 @@ All session summaries from our Wild Beyond the Witchlight campaign.
     <a href="{{ site.baseurl }}/wbtw/sessions/4/">Session 4: Hearts and Heads</a>
     <p class="description">The party joins the Soggy Court, sneaks into Bavlorna's cottage, meets a heartless musician in a toadstool patch, defeats a coup plotter, and earns the title Duke of Muckstone.</p>
   </li>
+  <li>
+    <a href="{{ site.baseurl }}/wbtw/sessions/5/">Session 5: Tea with Bavlorna</a>
+    <p class="description">The party searches the hag's cottage top to bottom, recovers a frozen beating heart, takes tea with Bavlorna and a shadowless merchant, agrees to three tasks — and wakes the thing in the well.</p>
+  </li>
+  <li>
+    <a href="{{ site.baseurl }}/wbtw/sessions/6/">Session 6: Into Thither</a>
+    <p class="description">The gelatinous cube falls, Pip shakes a hag's hand, Octavian gets his heart back, and a balloon carries the party into Thither — where a cursed gold-spinner, a disguised oni, and Dirlagraun's lost child await.</p>
+  </li>
 </ul>

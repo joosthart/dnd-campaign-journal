@@ -294,6 +294,7 @@ em { color: var(--text-muted); }
 :root {
   --carnival: #d4a574;
   --hither: #7a9e7e;
+  --thither: #5aa89a;
   --hostile: #c75a6d;
   --portal: #a88bd4;
 }
@@ -362,6 +363,7 @@ em { color: var(--text-muted); }
 }
 .region-banner.carnival .region-name { color: var(--carnival); }
 .region-banner.hither .region-name { color: var(--hither); }
+.region-banner.thither .region-name { color: var(--thither); }
 
 /* Path line connectors */
 .path-line {
@@ -374,6 +376,7 @@ em { color: var(--text-muted); }
 }
 .path-line.carnival { background: var(--carnival); opacity: 0.5; }
 .path-line.hither { background: var(--hither); opacity: 0.5; }
+.path-line.thither { background: var(--thither); opacity: 0.5; }
 
 /* Portal marker */
 .portal-marker {
@@ -471,6 +474,12 @@ em { color: var(--text-muted); }
 .stop[data-region="hither"] .stop-type { color: var(--hither); }
 .stop[data-region="hither"] .stop-dot { background: var(--hither); border-color: var(--hither); box-shadow: 0 0 8px rgba(122,158,126,0.4); }
 .stop[data-region="hither"] .stop-stem { background: var(--hither); }
+
+.stop[data-region="thither"] .stop-card { border-left: 3px solid var(--thither); }
+.stop[data-region="thither"] .stop-name,
+.stop[data-region="thither"] .stop-type { color: var(--thither); }
+.stop[data-region="thither"] .stop-dot { background: var(--thither); border-color: var(--thither); box-shadow: 0 0 8px rgba(90,168,154,0.4); }
+.stop[data-region="thither"] .stop-stem { background: var(--thither); }
 
 .stop[data-region="hostile"] .stop-card { border-left: 3px solid var(--hostile); }
 .stop[data-region="hostile"] .stop-name,
