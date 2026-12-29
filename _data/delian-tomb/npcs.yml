@@ -35,7 +35,7 @@
   status: ally
   short: A big, nervous smith whose nine-year-old daughter was taken in the night.
   long: >-
-    Burst into the tavern shouting "They took Bess!" after small "vermin from the
+    Burst into the tavern shouting "They took Dira!" after small "vermin from the
     forest" carried his daughter off into the Boar Woods. He only uses his hammer
     for forging. He offered the party 25 gold pieces each to bring her home and
     paid 8 silver up front, which was all he had on him. Toby's questioning found
@@ -43,7 +43,7 @@
   first_session: 1
   last_session: 1
 
-- name: Bess
+- name: Dira
   role: Ignal's daughter
   faction: Daggerford
   location: Unknown, somewhere inside the hill
@@ -57,7 +57,7 @@
   first_session: 1
   last_session: 1
 
-- name: Chuck
+- name: Jacque
   role: Tavern waiter
   faction: Daggerford
   location: The tavern, Daggerford
@@ -74,7 +74,7 @@
 # ─── The Hill ────────────────────────────────────────────────────────────────
 
 - name: Cat-like creatures
-  role: Bess's kidnappers
+  role: Dira's kidnappers
   faction: The Hill
   location: The Boar Woods and the hill beyond
   status: hostile

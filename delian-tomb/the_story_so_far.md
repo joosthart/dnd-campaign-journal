@@ -27,9 +27,9 @@ campaign: delian-tomb
 
 The four of them met about a week and a half ago in a backwater town deep in the forest, each short on coin and each, for reasons of their own, headed for Waterdeep. A few hireling jobs showed them they worked well together, so they kept walking together. Then the forest opened onto a small town, and the sign read **Daggerford**.
 
-Their entrance stopped the tavern cold: a dragonborn in diamonds, a pocket-sized goliath cleric with a beer, a tiefling wearing half the forest, and a sweet-faced elf the locals assumed was lost. They had barely got their drinks (ale, cacao, unfiltered pond water and something called vodka) when the door burst open. Ignal, the town smith, stumbled in shouting that **they had taken Bess**. Small "vermin from the forest" had come in the night and carried his nine-year-old daughter off into the **Boar Woods**. No one in the tavern moved. Daggerford is farmers and smiths, and the Waterdeep guards weren't around.
+Their entrance stopped the tavern cold: a dragonborn in diamonds, a pocket-sized goliath cleric with a beer, a tiefling wearing half the forest, and a sweet-faced elf the locals assumed was lost. They had barely got their drinks (ale, cacao, unfiltered pond water and something called vodka) when the door burst open. Ignal, the town smith, stumbled in shouting that **they had taken Dira**. Small "vermin from the forest" had come in the night and carried his nine-year-old daughter off into the **Boar Woods**. No one in the tavern moved. Daggerford is farmers and smiths, and the Waterdeep guards weren't around.
 
-The party took the job. Ignal offered 25 gold each to bring Bess home, and 10 gold for every creature ear brought to the town hall. When Natasha demanded money up front, he emptied his pockets of eight silver. Chuck the waiter vouched for him and put the party's drinks on the house. At the smithy they found signs of a struggle and a trail that smelled of **sulfur**.
+The party took the job. Ignal offered 25 gold each to bring Dira home, and 10 gold for every creature ear brought to the town hall. When Natasha demanded money up front, he emptied his pockets of eight silver. Jacque the waiter vouched for him and put the party's drinks on the house. At the smithy they found signs of a struggle and a trail that smelled of **sulfur**.
 
 Toby followed it into the woods until dark. They camped in a sheltered clearing, where Natasha won Olga's cloak in a contest of strength, Toby shared the wisdom of grasshoppers, and Olga, meditating, heard something in the trees: two boars, whom Toby greeted with *Speak with Animals*. ("Food?" "Friend.") Dagmar dropped his mace on Natasha's head. Natasha declined to explain her diamonds. Toby told them this was the forest where he was born, and where his parents left him.
 
@@ -37,10 +37,10 @@ At dawn the trail led to the hills, where the party met their quarry: small crea
 
 The trail ended at a **crumbling stone entrance** into a hill, guarded by two more creatures. Olga charmed them while Natasha snuck up, then Natasha missed and slashed her own leg. Toby and Dagmar finished the guards. Below, in a chamber thick with sulfur and the smell of unwashed bodies, a low rhythmic chant echoed. Three more creatures shot Toby and Olga the moment they said hello, and only quick fire, a well-aimed arrow and Dagmar's healing got them through. On the wall was carved **the vow of the order**:
 
-> *Against scales, whatever shape it wears. For order, whatever it may cost, this we pledge. And what binds us is our word.*
+> *Against chaos, whatever shape it wears. For order, whatever it may cost, this we pledge. And what binds us is our word.*
 > *Keep the pledge. By your word.*
 
-Beyond the chamber, a trapped corridor rained pins on Dagmar. Around its corner he saw an **altar**, a larger, hooded cat-creature chanting over it with a wooden stick, and behind it the **statue of a knight with a broken sword**. There is still no sign of Bess. The party is battered and deciding who should lead the way in.
+Beyond the chamber, a trapped corridor rained pins on Dagmar. Around its corner he saw an **altar**, a larger, hooded cat-creature chanting over it with a wooden stick, and behind it the **statue of a knight with a broken sword**. There is still no sign of Dira. The party is battered and deciding who should lead the way in.
 
 ---
 
@@ -48,9 +48,9 @@ Beyond the chamber, a trapped corridor rained pins on Dagmar. Around its corner 
 
 ### People
 
-- **Ignal**: Daggerford's smith, a big, nervous man who forges tools and keeps his hammer close. His nine-year-old daughter **Bess** was taken from her bedroom in the night. He's offering 25 gp each for her safe return.
-- **Bess**: Ignal's nine-year-old daughter, carried off into the Boar Woods. Not yet found.
-- **Chuck**: The broad-chested, nervous waiter at the Daggerford tavern, who has lived there "forty summers". He vouched for Ignal and put the party's drinks on the house.
+- **Ignal**: Daggerford's smith, a big, nervous man who forges tools and keeps his hammer close. His nine-year-old daughter **Dira** was taken from her bedroom in the night. He's offering 25 gp each for her safe return.
+- **Dira**: Ignal's nine-year-old daughter, carried off into the Boar Woods. Not yet found.
+- **Jacque**: The broad-chested, nervous waiter at the Daggerford tavern, who has lived there "forty summers". He vouched for Ignal and put the party's drinks on the house.
 
 ### The Creatures
 
@@ -67,7 +67,7 @@ Beyond the chamber, a trapped corridor rained pins on Dagmar. Around its corner 
 
 ### Lore
 
-- **The vow of the order**: "Against scales, whatever shape it wears. For order, whatever it may cost, this we pledge. And what binds us is our word." Beneath it: "Keep the pledge. By your word." It feels like a riddle.
+- **The vow of the order**: "Against chaos, whatever shape it wears. For order, whatever it may cost, this we pledge. And what binds us is our word." Beneath it: "Keep the pledge. By your word." It feels like a riddle.
 - **A statue of a knight with a broken sword** stands behind the altar.
 
 ### Inventory & Rewards
@@ -81,9 +81,9 @@ Beyond the chamber, a trapped corridor rained pins on Dagmar. Around its corner 
 
 ## Open Threads
 
-- Where is **Bess**, and is she still alive?
+- Where is **Dira**, and is she still alive?
 - Why would the creatures take a child? (Natasha: "It's a sacrifice.")
-- What is **the order**, what are the "scales" it vows to oppose, and what is the pledge?
+- What is **the order**, what is the "chaos" it vows to oppose, and what is the pledge?
 - Who is the **knight with the broken sword**?
 - What is the hooded creature chanting, and what is its stick?
 - Does the **X** on the map mark this hill, or something else?

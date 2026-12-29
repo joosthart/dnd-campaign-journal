@@ -9,7 +9,7 @@ campaign: delian-tomb
 
 **Race:** High Elf | **Class:** Sorcerer | **Age:** Unknown
 
-A blonde, light-footed high elf with a sweet face, which is why the townsfolk of Daggerford took one look and decided she must be lost. Olga accepts everyone. When the tavern stared at Toby, she put her arm around him: "These idiots don't know a good man when they see one." She orders cacao with mushrooms, because cacao opens the heart.
+A blonde, light-footed high elf with a sweet face, which is why the townsfolk of Daggerford took one look and decided she must be lost. Olga accepts everyone. She orders cacao with mushrooms, because cacao opens the heart.
 
 She says she was "born proud" and is "a proud elf", and that is all she has said about her past. As an elf she doesn't sleep. She meditates, which is how she heard the boars rustling in the night.
 

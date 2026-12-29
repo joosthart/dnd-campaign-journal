@@ -52,6 +52,6 @@ The user is the **DM** of this campaign. The site is read by the **players**, so
 - **Private intake** lives in `_intake/` (gitignored, excluded from the build): `characters.md` holds player names and **full written backstories**, and `dm_notes.md` holds spellings and secrets. Use them to understand the story, but **never publish them**:
   - Natasha's, Toby's and Olga's full backstories are private until revealed in play. Character pages and summaries may only contain what was said at the table.
   - Player names never appear on the site.
-- **Transcripts** come from Notion's meeting notes (one shared microphone; speaker labels A–W are meaningless). Identify speakers by content. Table talk mixes English with some Dutch.
-- **Names**: Ignal (the smith, transcribed as Igno/Iggal/Igne), Bess (his daughter; the name from the published adventure, though the transcript has "Dila"/"Dara"), Chuck (the waiter), Daggerford (also "Daggerforth"), the Boar Woods.
+- **Transcripts** come from Notion's meeting notes (one shared microphone; speaker labels A–W are meaningless). Identify speakers by content, and only attribute a quote when the context makes the speaker clear (who was just addressed, who is described, what their character would do); otherwise leave it unattributed. Table talk mixes English with some Dutch.
+- **Names**: Ignal (the smith, transcribed as Igno/Iggal/Igne), Dira (his daughter; transcribed as "Dila"/"Dara"), Jacque (the waiter), Daggerford (also "Daggerforth"), the Boar Woods.
 - **Journey regions** are declared in `delian-tomb/journey.html` (`town`, `woods`, `tomb`). Add new ones there before using them in `_data/delian-tomb/journey.yml`.

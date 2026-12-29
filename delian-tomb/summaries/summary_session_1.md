@@ -25,17 +25,17 @@ About a week and a half ago, four strangers who were each short on coin met in a
 
 The forest finally opened onto a small town. A sign at the entrance read **Daggerford**. The sun was well past noon, the wind smelled of rain, and after days of sleeping on roots, the four travellers wanted a proper bed. They found an inviting tavern and walked in.
 
-It was a small town that didn't see many travellers, and every head turned. First came a dragonborn in diamonds and high heels. Behind her was a goliath in cleric's robes who was, inexplicably, barely taller than a barrel, holding a beer. Then came a tiefling who looked like part of the forest had followed him inside, fox and all, and the locals edged away from him. Olga, seeing the stares, put her arm around Toby: "These idiots don't know a good man when they see one." The townsfolk, meanwhile, decided Olga must be lost.
+It was a small town that didn't see many travellers, and every head turned. First came a dragonborn in diamonds and high heels. Behind her was a goliath in cleric's robes who was, inexplicably, barely taller than a barrel, holding a beer. Then came a tiefling who looked like part of the forest had followed him inside, fox and all, and the locals edged away from him. Dagmar, who knew exactly how those stares felt, put an arm around Toby: "These idiots don't know a good man when they see one." Last came Olga, and the townsfolk decided she must be lost.
 
 A broad-chested human waiter took their orders: another ale for Dagmar, cacao (whatever that was) for Olga, unfiltered pond water for Toby, and vodka for Natasha, which arrived as something that smelled too strong to drink. When the waiter asked what brought them to Daggerford, Natasha told him it was none of his business. He scuttled back to the kitchen.
 
-### They Took Bess
+### They Took Dira
 
-The door burst open. A big man in a smith's apron stumbled in, shouting: **"They took Bess! They took her! Someone please help me!"** The tavern went quiet and looked at its drinks. No one stood up. Then the smith's eyes landed on the four strangers.
+The door burst open. A big man in a smith's apron stumbled in, shouting: **"They took Dira! They took her! Someone please help me!"** The tavern went quiet and looked at its drinks. No one stood up. Then the smith's eyes landed on the four strangers.
 
-"Vermin from the forest" had come in the night, small creatures he hadn't got a good look at, and carried off his nine-year-old daughter into the **Boar Woods**. He had a hammer, but only for forging. (Natasha: "Next time try throwing it at them.") Toby was ready to help for free. Natasha asked whether he had money.
+"Vermin from the forest" had come in the night, small creatures he hadn't got a good look at, and carried off his nine-year-old daughter into the **Boar Woods**. He had a hammer, but only for forging. ("Next time try throwing it at them," someone suggested.) Toby was ready to help for free. Natasha asked whether he had money.
 
-The smith, Ignal, offered everything he had: **25 gold pieces each** if they brought Bess home, plus **10 gold for every ear** of those creatures handed in at the town hall as proof. When Natasha demanded something up front, he turned out his pockets and produced eight silver pieces. That came to two silver each, and Toby, who doesn't care about money, got his share anyway. Chuck the waiter, who has lived in Daggerford "for forty summers", vouched for Ignal, explained that Daggerford is just farmers and smiths with no guards of its own, and declared their drinks on the house.
+The smith, Ignal, offered everything he had: **25 gold pieces each** if they brought Dira home, plus **10 gold for every ear** of those creatures handed in at the town hall as proof. When Natasha demanded something up front, he turned out his pockets and produced eight silver pieces. That came to two silver each, and Toby, who doesn't care about money, got his share anyway. Jacque the waiter, who has lived in Daggerford "for forty summers", vouched for Ignal, explained that Daggerford is just farmers and smiths with no guards of its own, and declared their drinks on the house.
 
 At the smithy, Toby questioned Ignal like a detective. Ignal had been hammering tools all night, and as far as Toby could tell he was telling the truth. The bedroom showed signs of a struggle: an overturned chair, a mess, but no clear sign of who had done it. Outside, though, there was a trail, and it **smelled of sulfur**.
 
@@ -79,7 +79,7 @@ Then Natasha, aggrieved that nobody had helped her, considered shooting Toby in 
 
 With the fighting over, the chamber came into view: three corpses, a small fire burning in the middle of the room, and on the left wall an inscription titled **the vow of the order**:
 
-> *Against scales, whatever shape it wears.*
+> *Against chaos, whatever shape it wears.*
 > *For order, whatever it may cost, this we pledge.*
 > *And what binds us is our word.*
 
@@ -95,7 +95,7 @@ The ear dispute flared up again. Natasha wanted Olga's, and Olga wouldn't give t
 
 The chamber's only exit was a short flight of steps down into a narrow corridor that turned sharply left. Dagmar cast *Light* and led the way, and on the bottom step something **clicked**. Metal pins rained from the ceiling and slashed his back and shoulder, leaving him at four hit points. He crawled clear. Looking more carefully this time, he saw that the cat-creatures had walked this corridor without setting the trap off.
 
-Dagmar crept to the corner and looked around it. Sixty feet away, in front of an **altar**, stood a larger cat-creature in a lopsided hood, holding a wooden stick that seemed to give off some kind of energy. It was the source of the chanting. Behind the altar stood the **statue of a knight with a broken sword**. The creature didn't see him. There was no sign of Bess.
+Dagmar crept to the corner and looked around it. Sixty feet away, in front of an **altar**, stood a larger cat-creature in a lopsided hood, holding a wooden stick that seemed to give off some kind of energy. It was the source of the chanting. Behind the altar stood the **statue of a knight with a broken sword**. The creature didn't see him. There was no sign of Dira.
 
 Dagmar slipped back to report. The party is battered (Olga at five hit points, Dagmar at four), and they were deciding who should heal and who should lead when the session ended.
 
@@ -103,21 +103,21 @@ Dagmar slipped back to report. The party is battered (Olga at five hit points, D
 
 ## Key Discoveries & Decisions
 
-- The party took the job: **25 gp each** to bring Bess, the smith's nine-year-old daughter, home, plus **10 gp per creature ear** at Daggerford's town hall. They received **2 sp each** up front, and their drinks at the tavern are on the house.
+- The party took the job: **25 gp each** to bring Dira, the smith's nine-year-old daughter, home, plus **10 gp per creature ear** at Daggerford's town hall. They received **2 sp each** up front, and their drinks at the tavern are on the house.
 - **Daggerford** has no guards of its own and depends on Waterdeep's, who aren't there.
-- Bess's kidnappers are small **half-goblin, half-cat creatures**. Their trail smells of **sulfur**, and their footprints are about Dagmar's size. They speak a language none of the party understands.
+- Dira's kidnappers are small **half-goblin, half-cat creatures**. Their trail smells of **sulfur**, and their footprints are about Dagmar's size. They speak a language none of the party understands.
 - A **map** taken from one of the creatures shows the forest, Daggerford and an **X** about 3 km north. The trail led the same way.
 - The trail ended at a **crumbling entrance into a hill**, guarded by the creatures, with stairs down into a tomb or shrine.
-- Inside: **the vow of the order** ("Against scales, whatever shape it wears…"), a trapped corridor, and an **altar** tended by a bigger, hooded, chanting cat-creature, with a **statue of a knight with a broken sword** behind it.
+- Inside: **the vow of the order** ("Against chaos, whatever shape it wears…"), a trapped corridor, and an **altar** tended by a bigger, hooded, chanting cat-creature, with a **statue of a knight with a broken sword** behind it.
 - Toby revealed that he was born in these woods, and abandoned there by his parents.
 - The party has collected a pile of creature ears. Exactly who holds how many is disputed.
 - The party chose not to rest at any point after the night in the woods.
 
 ## Open Threads
 
-- Where is **Bess**, and is she still alive? Nobody has seen her yet.
+- Where is **Dira**, and is she still alive? Nobody has seen her yet.
 - Why would these creatures **take a child**? (Natasha is sure it's a sacrifice.)
-- What is **the order**, and what does "against scales, whatever shape it wears" mean? What is the pledge they're asked to keep "by your word"?
+- What is **the order**, and what does "against chaos, whatever shape it wears" mean? What is the pledge they're asked to keep "by your word"?
 - Who is the **knight with the broken sword**?
 - What is the hooded creature **chanting**, and what is the stick in its hand?
 - Is the **X** on the map this hill, or something else?
@@ -126,16 +126,14 @@ Dagmar slipped back to report. The party is battered (Olga at five hit points, D
 
 ## Notable Quotes
 
-> **Olga** *(arm around Toby as the tavern stares)*: "These idiots don't know a good man when they see one."
+> **Dagmar** *(arm around Toby as the tavern stares)*: "These idiots don't know a good man when they see one."
 
 > **Waiter:** "What brings you here to Daggerford?"
 > **Natasha:** "That's none of your business."
 
-> **Natasha** *(to the smith)*: "Next time try throwing it at them."
-
 > **Dagmar:** "25 gold pieces can get me a lot of alcohol."
 
-> **Toby** *(on grasshoppers)*: "They jump around without giving a damn. It means you should care a little bit less."
+> **Toby** *(on grasshoppers)*: "Grasshoppers jump around without giving a damn. It means you should care a little bit less."
 
 > **Boars:** "Food? Food?" / "Friend?"
 > **Toby:** "Friend. Friend."
@@ -143,7 +141,7 @@ Dagmar slipped back to report. The party is battered (Olga at five hit points, D
 > **Dagmar** *(woken by Olga in the night)*: "If we were in danger, we'd be dead."
 
 > **Natasha** *(asked about her diamonds)*: "I'm rich. I was rich. I'm still rich, and I will be rich until I die."
-> **Olga:** "What do you do, then?"
+> *"What do you do, then?"*
 > **Natasha:** "Ah, that's a secret."
 
 > **Dagmar** *(on the mace)*: "It was a deliberate accident."

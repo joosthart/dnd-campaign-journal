@@ -9,7 +9,7 @@ campaign: delian-tomb
 
 **Race:** Goliath | **Class:** Cleric | **Age:** Unknown
 
-Goliaths are known as a tall, proud and strong people, which is why every head in the Daggerford tavern turned when Dagmar walked in. He has the strong goliath face, but he stands at about a third of normal goliath height. He wears a holy man's robes. And he is holding a beer.
+Goliaths are known as a tall, proud and strong people, which is why every head in the Daggerford tavern turned when Dagmar walked in. He has the strong goliath face, but he stands at about a third of normal goliath height. He wears a holy man's robes. And he is holding a beer. He knows how it feels to be stared at: when the tavern turned on Toby, Dagmar put an arm around him. "These idiots don't know a good man when they see one."
 
 Dagmar went to school to become a cleric ("How do you think I became a clerk?"). He is rarely without a drink and is looking forward to rest and "a lot of beer" after this quest. He took the job mostly because "25 gold pieces can get me a lot of alcohol."
 
