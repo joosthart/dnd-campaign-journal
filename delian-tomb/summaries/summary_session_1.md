@@ -87,7 +87,7 @@ Brushing the dust away revealed one more line beneath it:
 
 > *Keep the pledge. By your word.*
 
-None of them recognized it. To Olga it felt like a riddle. Natasha had already solved the whole thing, at least in her own mind: the girl is the secret descendant of someone important, and they're going to sacrifice her, "like in The Da Vinci Code."
+None of them recognized it. To Dagmar it felt like a riddle. Natasha had already solved the whole thing, at least in her own mind: the girl is the secret descendant of someone important, and they're going to sacrifice her, "like in The Da Vinci Code."
 
 The ear dispute flared up again. Natasha wanted Olga's, and Olga wouldn't give them up because Natasha was rude. Toby stood between them, and Olga shut it down: "No ladies, not today." Natasha kept her ears.
 
