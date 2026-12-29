@@ -89,7 +89,7 @@ Brushing the dust away revealed one more line beneath it:
 
 None of them recognized it. To Olga it felt like a riddle. Natasha had already solved the whole thing, at least in her own mind: the girl is the secret descendant of someone important, and they're going to sacrifice her, "like in The Da Vinci Code."
 
-The ear dispute flared up again. Natasha wanted Olga's, and Olga wouldn't give them up because Natasha was rude. Toby stood between them: "No ladies, not today." Natasha kept her ears.
+The ear dispute flared up again. Natasha wanted Olga's, and Olga wouldn't give them up because Natasha was rude. Toby stood between them, and Olga shut it down: "No ladies, not today." Natasha kept her ears.
 
 ### Pins and a Hooded Chanter
 
@@ -154,4 +154,4 @@ Dagmar slipped back to report. The party is battered (Olga at five hit points, D
 
 > **Natasha** *(after the last kill)*: "I just saved your ass and you're still complaining."
 
-> **Toby** *(stepping between Natasha and Olga)*: "No ladies, not today."
+> **Olga** *(as Toby steps between her and Natasha)*: "No ladies, not today."

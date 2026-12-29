@@ -15,4 +15,4 @@ Tieflings descend from demons. How that relates to his story is something the pa
 
 He is the party's tracker. He followed the sulfur-scented trail from the smithy into the woods, keeping his nose to the ground (the tracks, he insists, also smell faintly of olives). He sees in the dark. He cast *Speak with Animals* to talk down two curious boars ("Food?" "Friend."). He is broke and doesn't mind. He offered to help the smith for free.
 
-In combat he swings a *Shillelagh* and throws *Fire Bolt*. He finished the first creature in a manner involving its intestines ("That's how we roll in the forest, guys"), caved in a guard's skull, and burned another creature's face on the tomb stairs. When Natasha and Olga squared off over the ears, Toby stepped between them: "No ladies, not today."
+In combat he swings a *Shillelagh* and throws *Fire Bolt*. He finished the first creature in a manner involving its intestines ("That's how we roll in the forest, guys"), caved in a guard's skull, and burned another creature's face on the tomb stairs. When Natasha and Olga squared off over the ears, Toby stepped between them.
