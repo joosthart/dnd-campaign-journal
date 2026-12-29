@@ -15,4 +15,4 @@ Asked about her diamonds, Natasha said only that she is rich, was rich, and will
 
 She is in it for the gold, first demanding money up front from a grieving father and later making sure she got her share of the ears. She is also the party's sharpest shot. She opened the first fight with an arrow from hiding and ended the fight on the tomb stairs by putting an arrow through a creature's eye. In between, a natural 1 meant she slashed her own leg.
 
-Her relationship with Dagmar got off to a bad start when he "accidentally" dropped his mace on her head while she slept. She won Olga's cloak to sleep on in a contest of strength. Frustrated that nobody helped her, she briefly considered shooting Toby in the back, then shot the enemy instead. "I just saved your ass and you're still complaining."
+Her relationship with Dagmar got off to a bad start when he "accidentally" dropped his mace on her head while she slept. She won Olga's cloak to sleep on in a contest of strength. Frustrated that nobody helped her, she briefly considered shooting Olga in the back, then shot the enemy instead. "I just saved your ass and you're still complaining."

@@ -73,7 +73,7 @@ Beyond the entrance, a mine-like stair led down into the dark. Toby and Olga, th
 
 **Three cat-creatures** answered with arrows. Toby took a hit, and Olga took an arrow in the thigh that left her with three hit points. Talking it over mid-fight, they agreed that attack was the best defence. Toby's *Fire Bolt* burned one creature's face, and it dropped. At the top of the stairs, Dagmar cast *Light*, and he and Natasha hurried down. Natasha's arrow hit the smallest creature between the eyes. Olga's *Burning Hands* scorched the last one. Dagmar's *Healing Word* brought her back on her feet, just before the creature's short sword found her again.
 
-Then Natasha, aggrieved that nobody had helped her, considered shooting Toby in the back. The table spent a tense moment on what happens to adventurers who turn on their party. In the end Natasha shot the last creature through the eye instead. "I just saved your ass and you're still complaining."
+Then Natasha, aggrieved that nobody had helped her, considered shooting Olga in the back. The table spent a tense moment on what happens to adventurers who turn on their party. In the end Natasha shot the last creature through the eye instead. "I just saved your ass and you're still complaining."
 
 ### The Vow of the Order
 
