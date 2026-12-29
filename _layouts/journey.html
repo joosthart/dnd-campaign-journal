@@ -4,6 +4,29 @@ layout: default
 
 {% assign journey = site.data[page.campaign].journey %}
 
+{% comment %}
+  Per-campaign region colors. Declare them in the journey page's front matter:
+    regions:
+      - key: town          # used as `region:` in _data/<slug>/journey.yml
+        label: Daggerford  # shown in the legend
+        color: "#c9a96e"
+  Regions not declared here fall back to the shared styles in style.css.
+{% endcomment %}
+{% if page.regions %}
+<style>
+  {% for r in page.regions %}
+  :root { --{{ r.key }}: {{ r.color }}; }
+  .region-banner.{{ r.key }} .region-name { color: var(--{{ r.key }}); }
+  .path-line.{{ r.key }} { background: var(--{{ r.key }}); opacity: 0.5; }
+  .stop[data-region="{{ r.key }}"] .stop-card { border-left: 3px solid var(--{{ r.key }}); }
+  .stop[data-region="{{ r.key }}"] .stop-name,
+  .stop[data-region="{{ r.key }}"] .stop-type { color: var(--{{ r.key }}); }
+  .stop[data-region="{{ r.key }}"] .stop-dot { background: var(--{{ r.key }}); border-color: var(--{{ r.key }}); box-shadow: 0 0 8px color-mix(in srgb, var(--{{ r.key }}) 40%, transparent); }
+  .stop[data-region="{{ r.key }}"] .stop-stem { background: var(--{{ r.key }}); }
+  {% endfor %}
+</style>
+{% endif %}
+
 <div class="journey-page">
   <div class="journey-header">
     <h1>The Journey So Far</h1>
@@ -53,6 +76,12 @@ layout: default
     <div class="journey-legend">
       {% for item in page.legend %}
         <span><span class="legend-dot" style="background: var(--{{ item.color }});"></span> {{ item.label }}</span>
+      {% endfor %}
+    </div>
+  {% elsif page.regions %}
+    <div class="journey-legend">
+      {% for r in page.regions %}
+        <span><span class="legend-dot" style="background: var(--{{ r.key }});"></span> {{ r.label }}</span>
       {% endfor %}
     </div>
   {% endif %}

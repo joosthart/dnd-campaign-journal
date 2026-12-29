@@ -12,3 +12,6 @@ IDEAS.md
 _site/
 .jekyll-cache/
 .jekyll-metadata
+
+# New-campaign intake forms (player names, DM notes — never commit)
+_intake/

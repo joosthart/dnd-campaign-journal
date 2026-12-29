@@ -14,6 +14,14 @@ A D&D 5e adventure through the Feywild. Four adventurers navigate a mysterious c
 - **Baba (Uma)** — Tabaxi monk, reluctant carnival worker turned adventurer
 - **Aruni** — Elf druid searching for someone she can't remember
 
+### [The Delian Tomb](delian-tomb/)
+A D&D 5e (2024) adventure starting at level 1. Four unlikely companions bound for Waterdeep stop in Daggerford, just as a smith's daughter is taken into the woods.
+
+- **Natasha** — Dragonborn rogue in diamonds and high heels
+- **Dagmar** — The smallest goliath anyone has ever seen, a beer-loving cleric
+- **Toby Torch** — Tiefling druid, ten years in the forest
+- **Olga Oak** — High elf sorcerer, "born proud"
+
 ---
 
 ## Project Structure
@@ -26,7 +34,8 @@ DnD/
 │   └── <slug>/
 │       └── journey.yml                # Journey timeline data (per campaign)
 ├── _includes/
-│   └── nav.html                       # Data-driven navigation
+│   ├── nav.html                       # Data-driven navigation
+│   └── portrait.html                  # Portrait that only renders if the image exists
 ├── _layouts/
 │   ├── default.html                   # Base HTML shell
 │   ├── home.html                      # Homepage layout
@@ -40,12 +49,13 @@ DnD/
 │   ├── new-campaign.sh                # Scaffold a new campaign
 │   └── new-character.sh               # Scaffold a new character page
 ├── index.md                           # Campaign hub homepage
-├── <slug>-journey.html                # Journey page (per campaign, frontmatter only)
 │
 └── <campaign-folder>/                 # One folder per campaign
     ├── index.md                       # Campaign landing page
     ├── sessions.md                    # Session list
     ├── the_story_so_far.md            # Running narrative + lore tracker
+    ├── journey.html                   # Journey page (front matter only: regions + colors)
+    ├── npcs.md                        # NPC directory page
     ├── CLAUDE.md                      # AI workflow rules for this campaign
     ├── characters/
     │   ├── index.md                   # Character list with portraits
@@ -83,7 +93,7 @@ This creates everything you need:
 | Campaign content folder | `<slug>/` (with index, sessions, characters, story tracker) |
 | Campaign CLAUDE.md | `<slug>/CLAUDE.md` (AI workflow rules) |
 | Journey data | `_data/<slug>/journey.yml` |
-| Journey page | `<slug>-journey.html` |
+| Journey page | `<slug>/journey.html` |
 | Claude skill | `.claude/skills/<slug>-new-session/` |
 | Image folder | `assets/images/<slug>/` |
 | Campaign registration | Appended to `_data/campaigns.yml` |
@@ -138,9 +148,18 @@ This will:
 - Update character pages with new information
 - Add the session to the session list and campaign landing page
 
-### 3. Update the journey timeline
+### 3. Check the journey timeline
 
-After processing, manually append new locations to `_data/<slug>/journey.yml`:
+The session skill appends new locations to `_data/<slug>/journey.yml`. Each `region:` key must be declared in the campaign's `<slug>/journey.html`, which sets its label and color, and the legend is built from that list:
+
+```yaml
+regions:
+  - key: town
+    label: Daggerford
+    color: "#c9a96e"
+```
+
+A stop looks like this:
 
 ```yaml
 - type: line

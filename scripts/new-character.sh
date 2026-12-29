@@ -54,7 +54,7 @@ permalink: /$CAMPAIGN/characters/$CHAR_SLUG/
 campaign: $CAMPAIGN
 ---
 
-<img src="{{ site.baseurl }}/assets/images/$CAMPAIGN/profile-picture-$CHAR_SLUG.jpeg" alt="$CHAR_NAME" class="character-portrait">
+{% include portrait.html src="/assets/images/$CAMPAIGN/profile-picture-$CHAR_SLUG.jpeg" alt="$CHAR_NAME" class="character-portrait" %}
 
 **Race:** $RACE | **Class:** $CLASS | **Age:** Unknown
 

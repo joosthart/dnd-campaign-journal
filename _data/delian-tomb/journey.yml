@@ -1,0 +1,155 @@
+# Journey timeline data for The Delian Tomb.
+# Add new stops as sessions are played. Only include discovered locations.
+#
+# Types: region, stop, line, portal
+# Categories: Landmark, Location, Dangerous
+#
+# Example:
+#
+# - type: region
+#   region: regionname
+#   name: "Region Display Name"
+#   sub: "Session 1"
+#
+# - type: stop
+#   region: regionname
+#   category: Landmark
+#   name: "Location Name"
+#   short: "Brief one-line description."
+#   long: >-
+#     Detailed description of what happened here. This is shown when
+#     the user clicks on the location in the journey timeline.
+#   session: 1
+#
+# - type: line
+#   region: regionname
+#
+# - type: portal
+#   label: "Portal Label"
+
+- type: region
+  region: town
+  name: Daggerford
+  sub: Session 1
+
+- type: stop
+  region: town
+  category: Location
+  name: The Tavern
+  short: Where the party drank, got stared at, and took the job.
+  long: >-
+    A crowded little tavern in a town that rarely sees travellers. Ale for Dagmar,
+    cacao for Olga, pond water for Toby and vodka for Natasha. Then Ignal the smith
+    burst in shouting "They took Bess!", and the party agreed to bring his daughter
+    home for 25 gold each, plus 10 per creature ear. Chuck the waiter put their
+    drinks on the house.
+  session: 1
+
+- type: line
+  region: town
+
+- type: stop
+  region: town
+  category: Location
+  name: Ignal's Smithy
+  short: Signs of a struggle, and a trail that smells of sulfur.
+  long: >-
+    Three chimneys and the smell of a furnace. Toby questioned Ignal and found him
+    truthful. Bess's bedroom showed an overturned chair and a mess, and outside
+    the party found a trail that smelled of sulfur, leading into the Boar Woods.
+  session: 1
+
+- type: region
+  region: woods
+  name: The Boar Woods
+  sub: Session 1
+
+- type: stop
+  region: woods
+  category: Location
+  name: The Clearing Camp
+  short: A night of stolen cloaks, grasshopper wisdom, and two boars.
+  long: >-
+    After two hours on the trail the light gave out. Toby built a fire in a
+    sheltered clearing. Natasha won Olga's cloak in a contest of strength. Two
+    boars came sniffing in the night, and Toby cast Speak with Animals: "Food?"
+    "Friend." Dagmar dropped his mace on Natasha's head, deliberately by accident.
+    Toby revealed he was born in these woods.
+  session: 1
+
+- type: line
+  region: woods
+
+- type: stop
+  region: woods
+  category: Dangerous
+  name: The Hills' Edge
+  short: First fight with the cat-like creatures. A map with an X.
+  long: >-
+    Where the forest gives way to low hills. Two half-goblin, half-cat creatures
+    stood on a hill. The fight nearly killed Dagmar and ended with Toby's
+    shillelagh, and some intestines. On the bodies: short swords, a shortbow, and
+    a crumpled map with a big X about three kilometres north.
+  session: 1
+
+- type: region
+  region: tomb
+  name: The Hill
+  sub: Session 1
+
+- type: stop
+  region: tomb
+  category: Dangerous
+  name: The Crumbling Entrance
+  short: Two guards, one charming elf, and one self-inflicted leg wound.
+  long: >-
+    A crumbling stone entrance leading down into a hill, guarded by two arguing
+    cat-creatures. Olga distracted them ("Hi guys, how are you?") while Natasha
+    snuck up, missed, and later slashed her own leg on a natural 1. Toby and
+    Dagmar's Toll the Dead finished the guards.
+  session: 1
+
+- type: line
+  region: tomb
+
+- type: stop
+  region: tomb
+  category: Landmark
+  name: Chamber of the Vow
+  short: Three more creatures, a small fire, and words carved into the wall.
+  long: >-
+    Down the stairs, in air thick with sulfur and the smell of unwashed bodies,
+    three creatures attacked Toby and Olga. On the left wall is carved the vow of
+    the order: "Against scales, whatever shape it wears. For order, whatever it
+    may cost, this we pledge. And what binds us is our word." Beneath it: "Keep
+    the pledge. By your word."
+  session: 1
+
+- type: line
+  region: tomb
+
+- type: stop
+  region: tomb
+  category: Dangerous
+  name: The Pin Trap Corridor
+  short: A narrow corridor with a sharp left turn and a nasty bottom step.
+  long: >-
+    Five steps down into a narrow corridor. On the bottom step something clicked,
+    and metal pins rained down on Dagmar. Strangely, the creatures walk this way
+    without setting it off.
+  session: 1
+
+- type: line
+  region: tomb
+
+- type: stop
+  region: tomb
+  category: Landmark
+  name: The Altar
+  short: A hooded chanter, a wooden stick, and a knight with a broken sword.
+  long: >-
+    Seen from around the corner, sixty feet away: a larger, hooded cat-creature
+    chanting before an altar, holding a wooden stick that seems to give off
+    energy. Behind the altar stands a statue of a knight with a broken sword.
+    No sign of Bess yet. This is where session 1 ended.
+  session: 1

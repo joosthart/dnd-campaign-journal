@@ -16,3 +16,19 @@
       url: /wbtw/npcs/
     - label: Journey
       url: /wbtw/journey/
+
+- slug: delian-tomb
+  name: "The Delian Tomb"
+  tagline: "Four unlikely companions, a stolen child, and a hill that hums in the dark."
+  status: active
+  nav:
+    - label: Story
+      url: /delian-tomb/story/
+    - label: Sessions
+      url: /delian-tomb/sessions/
+    - label: Characters
+      url: /delian-tomb/characters/
+    - label: NPCs
+      url: /delian-tomb/npcs/
+    - label: Journey
+      url: /delian-tomb/journey/

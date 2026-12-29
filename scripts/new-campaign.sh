@@ -52,7 +52,7 @@ campaign: $SLUG
 <ul class="party-grid">
   <!-- Add party members:
   <li>
-    <img src="{{ site.baseurl }}/assets/images/$SLUG/profile-name.jpeg" alt="Name" class="party-portrait">
+    {% include portrait.html src="/assets/images/$SLUG/profile-picture-name.jpeg" alt="Name" class="party-portrait" %}
     <strong><a href="{{ site.baseurl }}/$SLUG/characters/name/">Character Name</a></strong>
     <span class="race">Race Class</span>
   </li>
@@ -107,7 +107,7 @@ The adventurers of $NAME — as known from our sessions.
 <ul class="character-list">
   <!-- Characters will be added here:
   <li>
-    <img src="{{ site.baseurl }}/assets/images/$SLUG/profile-name.jpeg" alt="Name" class="character-thumb">
+    {% include portrait.html src="/assets/images/$SLUG/profile-picture-name.jpeg" alt="Name" class="character-thumb" %}
     <div>
       <a href="{{ site.baseurl }}/$SLUG/characters/name/">Character Name</a>
       <span class="race">Race Class</span>
@@ -250,11 +250,16 @@ Process the transcript for session **\$ARGUMENTS** and produce all campaign jour
    - Use only knowledge the party has gained in-game — no spoilers
    - Status values: ally | neutral | hostile | defeated | missing | deceased | unknown
 
-6. **Update the website**:
+6. **Update the journey timeline**: Edit \`_data/$SLUG/journey.yml\`:
+   - Add a stop for each notable location the party visited this session
+   - Add region banners and lines as the party enters new areas
+   - Every \`region:\` key used must be declared under \`regions:\` in \`$SLUG/journey.html\` (key, label, color)
+
+7. **Update the website**:
    - Add the new session to the card lists in \`$SLUG/index.md\` and \`$SLUG/sessions.md\`
    - Update character pages in \`$SLUG/characters/\` with any new information revealed this session
 
-7. **Present results**: Show the user the new summary and a brief changelog of what was updated (story, NPCs, journey, characters).
+8. **Present results**: Show the user the new summary and a brief changelog of what was updated (story, NPCs, journey, characters).
 
 ## Critical Rules
 
@@ -328,19 +333,21 @@ cat > "$ROOT/_data/$SLUG/journey.yml" << EOF
 #   label: "Portal Label"
 EOF
 
-# ── Journey page ──
-cat > "$ROOT/$SLUG-journey.html" << EOF
+# ── Journey page (lives in the campaign folder; the permalink sets the URL) ──
+cat > "$CAMPAIGN_DIR/journey.html" << EOF
 ---
 layout: journey
 title: Journey Map
 permalink: /$SLUG/journey/
 campaign: $SLUG
 subtitle: "Follow the party's journey through $NAME"
-legend: []
-# Add legend entries as regions are discovered:
-# legend:
-#   - label: Region Name
-#     color: css-variable-name
+# Regions color the timeline and build the legend. Each key is used as
+# region: in _data/$SLUG/journey.yml. Add regions as the party discovers them.
+regions: []
+# regions:
+#   - key: town
+#     label: Starting Town
+#     color: "#c9a96e"
 ---
 EOF
 
@@ -367,12 +374,13 @@ cat >> "$ROOT/_data/campaigns.yml" << EOF
       url: /$SLUG/journey/
 EOF
 
-# ── Exclude transcripts from build ──
-if ! grep -q "$SLUG/transcripts/" "$ROOT/_config.yml"; then
-  # Add to exclude list
-  sed -i '' "/^exclude:/a\\
-\\  - $SLUG/transcripts/" "$ROOT/_config.yml"
-fi
+# ── Exclude transcripts and AI instructions from build ──
+for EXCL in "$SLUG/transcripts/" "$SLUG/CLAUDE.md"; do
+  if ! grep -q "  - $EXCL" "$ROOT/_config.yml"; then
+    sed -i '' "/^exclude:/a\\
+\\  - $EXCL" "$ROOT/_config.yml"
+  fi
+done
 
 # ── Summary ──
 echo ""
@@ -390,7 +398,7 @@ echo "  $SLUG/transcripts/              Transcript folder"
 echo "  $SLUG/summaries/                Summary folder"
 echo "  _data/$SLUG/journey.yml         Journey timeline data"
 echo "  _data/$SLUG/npcs.yml            NPC directory data"
-echo "  $SLUG-journey.html              Journey page (/$SLUG/journey/)"
+echo "  $SLUG/journey.html              Journey page (/$SLUG/journey/)"
 echo "  .claude/skills/$SLUG-new-session/  Claude skill for processing sessions"
 echo "  assets/images/$SLUG/            Image folder"
 echo ""

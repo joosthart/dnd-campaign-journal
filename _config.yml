@@ -6,6 +6,9 @@ baseurl: "/dnd-campaign-journal"
 markdown: kramdown
 
 exclude:
+  - delian-tomb/transcripts/
+  - delian-tomb/CLAUDE.md
+  - _intake/
   - wild-beyond-the-witchlight/transcripts/
   - wild-beyond-the-witchlight/CLAUDE.md
   - .claude/

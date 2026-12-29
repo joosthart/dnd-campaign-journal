@@ -1,0 +1,7 @@
+{% comment %}
+  Renders a portrait only if the image file exists, so character pages can be
+  created before portraits are added.
+  Usage: {% include portrait.html src="/assets/images/<slug>/profile-picture-x.jpeg" alt="Name" class="character-portrait" %}
+{% endcomment %}
+{% assign portrait_file = site.static_files | where: "path", include.src | first %}
+{% if portrait_file %}<img src="{{ site.baseurl }}{{ include.src }}" alt="{{ include.alt }}" class="{{ include.class }}">{% endif %}
