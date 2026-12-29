@@ -9,7 +9,7 @@ campaign: delian-tomb
 
 **Race:** High Elf | **Class:** Sorcerer | **Age:** Unknown
 
-A blonde, light-footed high elf with a sweet face, which is why the townsfolk of Daggerford took one look and decided she must be lost. Olga accepts everyone. She orders cacao with mushrooms, because cacao opens the heart.
+A blonde, light-footed high elf with a sweet face, which is why the townsfolk of Daggerford took one look and decided she must be lost. Olga accepts everyone. She is the spiritual one: she orders cacao with mushrooms, because cacao opens the heart, and she reads meaning into the grasshopper (it jumps around without caring, so you should care a little less).
 
 She says she was "born proud" and is "a proud elf", and that is all she has said about her past. As an elf she doesn't sleep. She meditates, which is how she heard the boars rustling in the night.
 

@@ -41,7 +41,7 @@ At the smithy, Toby questioned Ignal like a detective. Ignal had been hammering 
 
 ### A Night in the Boar Woods
 
-Toby took the lead, nose to the ground. The trail was easy to follow until the light faded, and after two hours with no sign of civilization, the party made camp. Toby got a fire going in a sheltered clearing. Natasha refused to sleep on the ground and decided to sleep on Olga's cloak instead. Olga declined, so the two settled it with a contest of strength, which Natasha won. Toby caught a grasshopper and told everyone that grasshoppers jump around without caring, which means you should care a little less. Olga, being an elf, did not sleep at all. She meditated.
+Toby took the lead, nose to the ground. The trail was easy to follow until the light faded, and after two hours with no sign of civilization, the party made camp. Toby got a fire going in a sheltered clearing. Natasha refused to sleep on the ground and decided to sleep on Olga's cloak instead. Olga declined, so the two settled it with a contest of strength, which Natasha won. Toby chased grasshoppers until he caught one and went to sleep. Olga, being an elf, did not sleep at all. She meditated, and shared the meaning of the grasshopper: it jumps around without caring, so you should care a little less.
 
 In the middle of the night, Olga heard rustling. She woke Dagmar ("If we were in danger, we'd be dead"), who was no help, and then Toby, who could see in the dark. In the trees stood **two boars**. Toby cast *Speak with Animals*, and the conversation went about as well as a conversation with boars can go:
 
@@ -133,7 +133,7 @@ Dagmar slipped back to report. The party is battered (Olga at five hit points, D
 
 > **Dagmar:** "25 gold pieces can get me a lot of alcohol."
 
-> **Toby** *(on grasshoppers)*: "Grasshoppers jump around without giving a damn. It means you should care a little bit less."
+> **Olga** *(on grasshoppers)*: "Grasshoppers jump around without giving a damn. It means you should care a little bit less."
 
 > **Boars:** "Food? Food?" / "Friend?"
 > **Toby:** "Friend. Friend."
